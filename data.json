@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-11-30T05:42:16Z",
+ "derniereMaj": "2026-12-02T05:50:00Z",
  "synthese": {
   "maj": "2026-11-30T05:42:16Z",
   "periode": "Semaine du 30 novembre 2026",
@@ -15,6 +15,140 @@
  },
  "articles": [
   {
+   "id": "2026-12-01-bangkok-airport-rail-link-wallet",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-12-01",
+   "resume": "Depuis le 1er décembre, les voyageurs de la ligne aéroport–centre-ville paient leur trajet en approchant leur smartphone des portiques sans contact, après des tests menés avec Krungthai Bank. La Red Line ferroviaire a ajouté le même jour le paiement par téléphone.",
+   "retenir": "Le transport public est l'usage qui installe le réflexe du paiement mobile sans contact : une piste de partenariat pour les banques avec les réseaux de transport urbain.",
+   "source": "The Thaiger",
+   "techno": "tokenisation",
+   "theme": "Wallets & tokenisation",
+   "titre": "À Bangkok, l'Airport Rail Link accepte le paiement par téléphone avec Google Wallet et Samsung Wallet",
+   "url": "https://thethaiger.com/news/bangkok/airport-rail-link-adds-tap-to-pay-by-phone-from-december-1",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-01-bce-euro-numerique-130-institutions",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-12-01",
+   "resume": "L'appel à manifestation d'intérêt de la BCE a attiré 130 institutions pour tester des cas d'usage de l'euro numérique, comme l'indemnisation automatique des retards de voyage ou la détection de fraude. Un pilote avec environ 40 000 employés de l'Eurosystème est prévu en septembre 2027.",
+   "retenir": "Les banques européennes se positionnent tôt sur les services autour de la monnaie numérique de banque centrale : une démarche à suivre pour le projet de la BCEAO.",
+   "source": "FinScans (d'après Cointelegraph)",
+   "techno": "cbdc",
+   "theme": "Régulation",
+   "titre": "Euro numérique : 130 banques, fintechs et universités candidates pour tester des usages",
+   "url": "https://finscans.com/news/2026/12/01/ecb-digital-euro-initiative-attracts-130-institutions-for",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-01-biocatch-fraude-agentique-fetes",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-12-01",
+   "resume": "BioCatch, que Visa vient de racheter, s'attend à une vague de faux sites et d'hameçonnage fabriqués à bas coût grâce à l'IA, menant à des prises de contrôle de comptes. Il signale aussi des agents IA utilisés pour ouvrir en masse des comptes sous fausse identité.",
+   "retenir": "Les contrôles d'ouverture de compte et de connexion doivent désormais distinguer un humain, un agent autorisé et un robot frauduleux.",
+   "source": "Payments Dive",
+   "techno": "fraude-ia",
+   "theme": "Sécurité & fraude",
+   "titre": "Fêtes de fin d'année : BioCatch (Visa) alerte sur la fraude dopée à l'IA et aux agents",
+   "url": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-01-fintechs-africaines-credit-pme",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-12-01",
+   "resume": "Paystack a ouvert une banque de microfinance, Payaza rachète Seesail au Ghana et Djamo sépare ses activités cartes, crédit et investissement en Côte d'Ivoire. Mais la plupart des prêts mobiles restent inférieurs à 20 dollars et peu financent les petites entreprises.",
+   "retenir": "Le crédit aux PME adossé aux flux de paiement reste un terrain libre : une banque qui voit les encaissements de ses commerçants peut y prendre de l'avance.",
+   "source": "Osiris (Agence Ecofin)",
+   "techno": "finance-embarquee",
+   "theme": "Crédit & BNPL",
+   "titre": "Les fintechs africaines élargissent leurs services, mais prêtent encore peu aux PME",
+   "url": "https://www.osiris.sn/les-fintechs-africaines-diversifient-leurs-services-mais-le-credit-aux-pme.html",
+   "zone": "Afrique"
+  },
+  {
+   "id": "2026-12-01-mastercard-krungthai-agentique-compte",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-12-01",
+   "essentiel": true,
+   "pourquoi": "Ce schéma (agent IA + paiement instantané + demande de paiement) est transposable à PI-SPI : votre banque pourrait être la première de la zone à le proposer à ses clients et à ses commerçants.",
+   "resume": "En Thaïlande, Mastercard et Krungthai Bank permettent aux achats faits par un agent IA d'être réglés directement depuis le compte bancaire, en temps réel, via le système PromptPay. Une première transaction test a été réalisée avec le service « Request to Pay » de l'opérateur national ITMX.",
+   "retenir": "Le commerce par agents IA ne se limite plus aux cartes : il peut s'appuyer sur un système de paiement instantané national, comme PI-SPI demain.",
+   "source": "PR Newswire (Mastercard)",
+   "techno": "commerce-agentique",
+   "theme": "IA & commerce",
+   "titre": "Mastercard et Krungthai Bank font payer les agents IA par compte bancaire et paiement instantané",
+   "url": "https://www.prnewswire.com/apac/news-releases/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments-302952620.html",
+   "zone": "International"
+  },
+  {
+   "id": "2026-11-30-axian-huawei-mixx-mvola",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-11-30",
+   "resume": "AXIAN Digibank & Fintech remplace le cœur des portefeuilles Mixx et MVola dans ses cinq marchés africains par une plateforme Huawei. Objectif annoncé : tripler la capacité de traitement des transactions et doubler la clientèle.",
+   "retenir": "Les opérateurs mobile money, présents au Togo et au Sénégal avec Mixx, investissent pour absorber plus de volume : la pression concurrentielle sur les banques va continuer de monter.",
+   "source": "The Paypers",
+   "techno": "passerelles-banque-wallet",
+   "theme": "Mobile money",
+   "titre": "AXIAN confie à Huawei la modernisation des plateformes mobile money Mixx et MVola",
+   "url": "https://thepaypers.com/fintech/news/axian-digibank-fintech-taps-huawei-for-mobile-money-platforms",
+   "zone": "Afrique"
+  },
+  {
+   "id": "2026-11-30-bvnk-mcp-assistants-ia",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-11-30",
+   "resume": "Grâce à une connexion MCP, les clients de BVNK peuvent consulter soldes et historique de transactions depuis Claude ou ChatGPT. L'assistant ne peut ni payer, ni déplacer des fonds, ni modifier les réglages.",
+   "retenir": "Donner aux clients entreprises un accès à leurs comptes depuis leur assistant IA, sans droit de payer, est un premier pas prudent qu'une banque peut envisager.",
+   "source": "The Paypers",
+   "techno": "commerce-agentique",
+   "theme": "IA & commerce",
+   "titre": "BVNK ouvre son portail marchand aux assistants IA, en lecture seule",
+   "url": "https://thepaypers.com/payments/news/bvnk-launches-read-only-mcp-connection-for-merchant-portal",
+   "zone": "International"
+  },
+  {
+   "id": "2026-11-30-papa-johns-truelayer-agent-vrp",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-11-30",
+   "resume": "Au Royaume-Uni, un agent IA de commande Papa John's a réglé un achat par « Pay by Bank », en s'appuyant sur les paiements récurrents variables (VRP) de Lloyds. Le client fixe un mandat avec plafonds dans son application bancaire et l'agent ne voit jamais ses identifiants.",
+   "retenir": "Le mandat de paiement géré dans l'application de la banque devient l'outil de contrôle des achats faits par l'IA : la banque garde la main sur la relation client.",
+   "source": "The Paypers",
+   "techno": "commerce-agentique",
+   "theme": "Open banking",
+   "titre": "Papa John's, TrueLayer et Lloyds testent un agent IA qui paie par virement plutôt que par carte",
+   "url": "https://thepaypers.com/payments/news/papa-johns-truelayer-and-lloyds-pilot-agentic-pay-by-bank-payments",
+   "zone": "International"
+  },
+  {
+   "id": "2026-11-30-postefinances-paysky-super-app",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-11-30",
+   "essentiel": true,
+   "pourquoi": "C'est un concurrent direct de votre application bancaire dans l'UEMOA : il combine paiement, épargne et assurance en un seul endroit. Un bon exemple à présenter pour défendre l'idée d'une super-app dans votre banque.",
+   "resume": "La branche financière de La Poste sénégalaise confie à l'égyptien PaySky sa future super-app : paiements, transferts, micro-épargne, micro-assurance, micro-investissement et commerce réunis dans une seule application, avec plus de 70 mini-services. Le réseau de bureaux de poste des 45 départements servira de relais pour l'adoption.",
+   "retenir": "Un acteur public à forte présence physique s'arme d'une super-app : les banques de la zone doivent elles aussi penser application unique et services du quotidien, pas seulement compte et carte.",
+   "source": "Osiris (Afrique ITnews)",
+   "techno": "finance-embarquee",
+   "theme": "Mobile money",
+   "titre": "PosteFinances Sénégal choisit PaySky pour lancer une super-application bancaire",
+   "url": "https://www.osiris.sn/postefinances-senegal-choisit-l-egyptien-paysky-pour-lancer-sa-super.html",
+   "zone": "UEMOA"
+  },
+  {
+   "id": "2026-11-30-unionpay-djibouti-east-africa-bank",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-11-30",
+   "resume": "East Africa Bank lance une carte prépayée virtuelle et une carte de débit physique UnionPay, une première à Djibouti. Elles visent les transferts et paiements vers la Chine pour les acheteurs, étudiants et employés d'entreprises chinoises.",
+   "retenir": "Une carte virtuelle ciblée sur un corridor précis (ici la Chine) est une offre simple qu'une banque peut lancer vite pour une clientèle commerçante.",
+   "source": "Media OutReach (UnionPay International)",
+   "techno": "carte-virtuelle",
+   "theme": "Cartes",
+   "titre": "UnionPay et East Africa Bank émettent les premières cartes UnionPay locales à Djibouti",
+   "url": "https://www.media-outreach.com/news/djibouti/2026/11/30/505199/unionpay-international-and-east-africa-bank-launch-first-local-card-issuance-in-djibouti/",
+   "zone": "Afrique"
+  },
+  {
    "id": "2026-11-28-binance-pay-bhoutan-usdt",
    "ajoute": "2026-11-30T05:42:16Z",
    "date": "2026-11-28",
@@ -26,6 +160,18 @@
    "titre": "Binance Pay, DK Bank et Tether veulent généraliser le paiement en stablecoin chez les commerçants du Bhoutan",
    "url": "https://www.manilatimes.net/2026/11/28/tmt-newswire/pr-newswire/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd/2479376",
    "zone": "International"
+  },
+  {
+   "id": "2026-11-27-uemoa-agrement-fintechs",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-11-27",
+   "resume": "La BCEAO comptait 34 établissements de paiement agréés au 31 août 2026, et les grands clients exigent désormais de vérifier la licence de leurs prestataires, comme le raconte Julaya. À partir du 1er juin 2027, les transferts de monnaie électronique entre pays de l'Union seront tarifés comme des transferts nationaux.",
+   "retenir": "Pour choisir ses partenaires fintech, une banque doit vérifier l'agrément BCEAO pays par pays, car il n'est pas reconnu automatiquement d'un pays à l'autre.",
+   "source": "Osiris (Agence Ecofin)",
+   "theme": "Régulation",
+   "titre": "Dans l'UEMOA, l'agrément BCEAO devient un argument commercial pour les fintechs",
+   "url": "https://www.osiris.sn/dans-l-uemoa-l-agrement-devient-un-argument-commercial-pour-les-fintechs.html",
+   "zone": "UEMOA"
   },
   {
    "id": "2026-11-27-visa-nbx-flex-stablecoin",
@@ -670,6 +816,19 @@
    "titre": "Samsung Wallet : les cartes Visa paient désormais les QR codes marchands en Asie",
    "url": "https://news.samsung.com/sg/visa-and-samsung-bring-scan-to-pay-to-mobile-devices-across-asia-pacific-with-samsung-wallet",
    "zone": "International"
+  },
+  {
+   "id": "2026-11-15-ghana-pertes-cyber-209-millions",
+   "ajoute": "2026-12-02T05:45:00Z",
+   "date": "2026-11-15",
+   "resume": "L'Autorité ghanéenne de cybersécurité a recensé 4 938 incidents entre janvier et septembre 2026, pour plus de 209,7 millions de cedis de pertes, contre 25 millions sur toute l'année 2025. La forte croissance des paiements numériques s'accompagne d'une explosion des pertes.",
+   "retenir": "Plus les paiements numériques progressent, plus la fraude suit : la sécurité doit avancer au même rythme que PI-SPI et les wallets dans l'UEMOA.",
+   "source": "Ghana News Agency",
+   "techno": "fraude-ia",
+   "theme": "Sécurité & fraude",
+   "titre": "Ghana : 209,7 millions de cedis perdus en cyberincidents en neuf mois",
+   "url": "https://gna.org.gh/2026/11/ghana-records-ghs209-7m-in-cybersecurity-losses-in-nine-months/",
+   "zone": "Afrique"
   },
   {
    "id": "2026-11-14-sama-money-pispi",
@@ -3682,6 +3841,12 @@
    "client": "Le client obtient une carte en quelques minutes depuis son téléphone, sans support plastique, pour payer en ligne, régler des abonnements ou acheter à l'international.",
    "exemples": [
     {
+     "date": "2026-11-30",
+     "source": "Media OutReach",
+     "texte": "À Djibouti, East Africa Bank lance avec UnionPay une carte prépayée virtuelle pour payer et envoyer de l'argent vers la Chine.",
+     "url": "https://www.media-outreach.com/news/djibouti/2026/11/30/505199/unionpay-international-and-east-africa-bank-launch-first-local-card-issuance-in-djibouti/"
+    },
+    {
      "date": "2026-11-26",
      "source": "Bénin Web TV",
      "texte": "MTN MoMo Bénin passe en phase commerciale sa carte virtuelle Mastercard émise par Orabank (pilote de 200 000 cartes, 500 FCFA l'émission, 0,5 % par recharge, 1,5 % par achat).",
@@ -3698,12 +3863,6 @@
      "source": "TechAfrica News",
      "texte": "Tech Mahindra et Mastercard intègrent les cartes virtuelles d'entreprise dans les ERP et outils d'achats.",
      "url": "https://techafricanews.com/2026/10/26/tech-mahindra-mastercard-modernise-enterprise-b2b-payments/"
-    },
-    {
-     "date": "2026-10-21",
-     "source": "Nairametrics",
-     "texte": "LemFi lance au Royaume-Uni une ligne de crédit utilisable via une carte virtuelle dans Apple Pay et Google Pay.",
-     "url": "https://nairametrics.com/2026/10/21/lemfi-launches-its-biggest-product-expansion-yet-alongside-a-new-global-brand-ambition-has-no-passport/"
     }
    ],
    "fonctionnement": "La carte est émise sous forme numérique (numéro, date d'expiration, code de sécurité) dans l'application. Elle peut être à usage unique, à plafond limité ou rechargeable, et se bloque en un clic.",
@@ -3725,6 +3884,12 @@
    "client": "Une monnaie émise directement par la banque centrale, utilisable sur téléphone comme des espèces numériques.",
    "exemples": [
     {
+     "date": "2026-12-01",
+     "source": "FinScans",
+     "texte": "130 institutions candidates pour tester des usages de l'euro numérique ; pilote prévu en septembre 2027 avec 40 000 employés de l'Eurosystème.",
+     "url": "https://finscans.com/news/2026/12/01/ecb-digital-euro-initiative-attracts-130-institutions-for"
+    },
+    {
      "date": "2026-11-05",
      "source": "BCE",
      "texte": "Piero Cipollone a présenté les chantiers de la BCE : pilote de l'euro numérique au second semestre 2027, règlement des actifs tokenisés en monnaie centrale (Pontes, déjà utilisé pour 1 milliard d'euros) et liaison des systèmes instantanés.",
@@ -3741,12 +3906,6 @@
      "source": "CryptoTicker",
      "texte": "La BCE lance l'appel aux e-commerçants (clôture le 27 octobre 2026) pour le pilote de l'euro numérique, prévu sur 12 mois à partir du second semestre 2027.",
      "url": "https://cryptoticker.io/en/digital-euro-pilot-how-to-take-part/"
-    },
-    {
-     "date": "2026-07-31",
-     "source": "Africtelegraph",
-     "texte": "La BCEAO annonce l'entrée en phase d'expérimentation d'une monnaie numérique de banque centrale, équivalent numérique du franc CFA, dans les huit pays de l'UEMOA.",
-     "url": "https://africtelegraph.com/blog/luemoa-lance-lexperimentation-dune-monnaie-numerique-regionale/"
     }
    ],
    "fonctionnement": "La banque centrale émet une version numérique de sa monnaie. Les banques la distribuent dans des portefeuilles. Elle peut fonctionner hors ligne et coexiste avec les billets.",
@@ -3767,35 +3926,35 @@
    "client": "Un assistant IA trouve un produit, le commande et le paie pour le client, selon des règles et des plafonds que le client a fixés.",
    "exemples": [
     {
+     "date": "2026-12-01",
+     "source": "PR Newswire",
+     "texte": "En Thaïlande, Mastercard et Krungthai Bank font régler les achats d'agents IA directement depuis le compte bancaire, en temps réel via PromptPay.",
+     "url": "https://www.prnewswire.com/apac/news-releases/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments-302952620.html"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "The Paypers",
+     "texte": "Au Royaume-Uni, un agent IA de Papa John's paie par virement (Pay by Bank) dans le cadre d'un mandat à plafonds géré dans l'appli Lloyds.",
+     "url": "https://thepaypers.com/payments/news/papa-johns-truelayer-and-lloyds-pilot-agentic-pay-by-bank-payments"
+    },
+    {
      "date": "2026-11-24",
      "source": "Swace News",
      "texte": "Agnic et GoBTC Pay réalisent un premier achat payé en bitcoin par un agent IA dans ChatGPT, validé par l'acheteur dans la conversation.",
      "url": "https://www.swacenews.com/2026/11/25/agnic-ai-and-gobtc-pay-bring-bitcoin-to-ai-agent-checkout-with-a-live-mainnet-purchase-in-chatgpt/"
     },
     {
-     "date": "2026-11-22",
-     "source": "Dataconomy",
-     "texte": "Visa Crypto Labs ouvre sur invitation, aux États-Unis, un portefeuille expérimental pour vérifier ses agents IA et les connecter à des places de marché.",
-     "url": "https://dataconomy.com/2026/11/23/visa-launches-invite-only-ai-agent-wallet-for-us-cardholders/"
-    },
-    {
      "date": "2026-11-24",
      "source": "The Paypers",
      "texte": "En Inde, Cashfree Wallet laisse des agents IA payer pour le client selon un budget, un nombre de paiements et une durée qu'il fixe, sans jamais voir ses données de paiement ; plus de 100 agents l'ont intégré.",
      "url": "https://thepaypers.com/payments/news/cashfree-launches-cashfree-wallet-to-let-ai-agents-make-payments"
-    },
-    {
-     "date": "2026-11-23",
-     "source": "The Paypers",
-     "texte": "Adyen ajoute Klarna à son offre agentique : premier moyen de paiement non-carte pour les achats faits par un agent IA, avec paiement en plusieurs fois possible.",
-     "url": "https://thepaypers.com/payments/news/adyen-adds-klarna-as-a-non-card-method-for-ai-agent-checkout"
     }
    ],
    "fonctionnement": "Les réseaux créent des tokens dédiés aux agents IA, avec des limites (montant, marchands autorisés) et une preuve que le client a donné son accord. Le commerçant sait qu'un agent agit au nom d'un client vérifié.",
    "nom": "Commerce agentique (l'IA qui paie pour le client)",
    "opportunite": "Sujet idéal pour se positionner en experte : peu de personnes le maîtrisent encore dans la zone, et il repose sur la tokenisation que les banques mettent en place aujourd'hui.",
    "ordre": 10,
-   "situation": "Le commerce par agents IA entre dans le grand public : ChatGPT Wallet aux États-Unis, programme Visa Agentic Ready ouvert à plus de 140 marchands et PSP, portefeuilles d'agents à budget (Cashfree, Lightspark), extensions d'achat pour assistants (Crossmint Menta). Le modèle s'élargit au-delà des cartes avec Klarna chez Adyen, et UnionPay l'intègre côté acquisition à Singapour. L'Afrique arrive dans la boucle avec Transsion et Visa.",
+   "situation": "Le commerce par agents IA entre dans le grand public : ChatGPT Wallet aux États-Unis, programme Visa Agentic Ready ouvert à plus de 140 marchands et PSP, portefeuilles d'agents à budget (Cashfree, Lightspark), extensions d'achat pour assistants (Crossmint Menta). Le modèle s'élargit au-delà des cartes avec Klarna chez Adyen, et UnionPay l'intègre côté acquisition à Singapour. L'Afrique arrive dans la boucle avec Transsion et Visa. Il s'ouvre aussi au paiement de compte à compte : Mastercard et Krungthai le relient au paiement instantané PromptPay, TrueLayer et Lloyds à des mandats de virement plafonnés.",
    "statut": "mon",
    "termes": [
     "Agent IA",
@@ -3854,6 +4013,12 @@
    "client": "Le client ou le petit commerçant obtient un petit crédit ou un découvert directement dans son application de paiement, sans dossier ni agence, et rembourse automatiquement sur ses prochains encaissements.",
    "exemples": [
     {
+     "date": "2026-11-30",
+     "source": "Osiris",
+     "texte": "PosteFinances Sénégal lance avec PaySky une super-app réunissant paiement, transfert, micro-épargne, micro-assurance et commerce.",
+     "url": "https://www.osiris.sn/postefinances-senegal-choisit-l-egyptien-paysky-pour-lancer-sa-super.html"
+    },
+    {
      "date": "2026-11-20",
      "source": "TechAfrica News",
      "texte": "Airtel Money passe au Malawi et en Tanzanie sur la plateforme mobiquity Pay de Comviva, avec un menu USSD simplifié pour les téléphones basiques et un lancement plus rapide de nouveaux produits. Elle doit ensuite porter le crédit digital, l'assurance, le paiement marchand et les versements publics.",
@@ -3870,12 +4035,6 @@
      "source": "PYMNTS",
      "texte": "PaysafeGo permet à une entreprise de proposer un wallet à sa marque, intégré par API ou hébergé en co-marquage.",
      "url": "https://www.pymnts.com/digital-payments/2026/paysafe-debuts-tool-to-help-businesses-launch-digital-wallets/"
-    },
-    {
-     "date": "2026-11-11",
-     "source": "The Next Web",
-     "texte": "Revolut Pay est proposé au paiement dans Uber et Uber Eats au Royaume-Uni et dans l'Espace économique européen, avec des points de fidélité RevPoints bonifiés.",
-     "url": "https://thenextweb.com/news/revolut-pay-uber-revpoints-uber-one"
     }
    ],
    "fonctionnement": "L'opérateur ou la banque analyse l'historique des paiements reçus et envoyés dans le wallet pour fixer un plafond. Le crédit est proposé au moment du besoin (payer un fournisseur, une course, un achat) et le remboursement est prélevé sur les flux entrants.",
@@ -3883,7 +4042,7 @@
    "opportunite": "Valoriser les données de paiement de la banque (TPE, QR, comptes marchands) pour proposer de la trésorerie instantanée aux commerçants et aux particuliers, avant que les opérateurs mobiles ne captent ce marché.",
    "ordre": 21,
    "prioritaire": false,
-   "situation": "Très développé au Kenya (Fuliza) et en Zambie, où Airtel ouvre l'investissement en Bourse depuis le wallet. Au Bénin, MTN MoMo, UBA et Jumo proposent depuis octobre 2025 le micro-crédit digital MoMo Kash. Dans l'UEMOA, le relèvement des plafonds du mobile money renforce l'intérêt de ces offres.",
+   "situation": "Très développé au Kenya (Fuliza) et en Zambie, où Airtel ouvre l'investissement en Bourse depuis le wallet. Au Bénin, MTN MoMo, UBA et Jumo proposent depuis octobre 2025 le micro-crédit digital MoMo Kash. Dans l'UEMOA, le relèvement des plafonds du mobile money renforce l'intérêt de ces offres. Dans l'UEMOA, PosteFinances Sénégal prépare une super-app avec PaySky.",
    "statut": "em",
    "termes": [
     "Finance embarquée",
@@ -3897,6 +4056,12 @@
    "id": "fraude-ia",
    "client": "Le client est mieux protégé : une transaction suspecte est bloquée ou vérifiée en temps réel, sans gêner les paiements normaux.",
    "exemples": [
+    {
+     "date": "2026-12-01",
+     "source": "Payments Dive",
+     "texte": "BioCatch (Visa) alerte sur les faux sites fabriqués par IA et les agents utilisés pour ouvrir des comptes sous fausse identité.",
+     "url": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/"
+    },
     {
      "date": "2026-11-23",
      "source": "Techpoint Africa",
@@ -3914,12 +4079,6 @@
      "source": "OSIRIS",
      "texte": "Le 9e Salon monétique régional du GIM-UEMOA s'est tenu les 19 et 20 novembre à Dakar sur le thème « Paiements dans l'UEMOA : innovation et sécurité ». La BCEAO y a rappelé que l'IA serait utilisée dans 55 % des cyberattaques en Afrique selon Interpol, et que PI-SPI réunit 175 participants.",
      "url": "https://www.osiris.sn/salon-monetique-regional-a-dakar-la-securite-des-paiements-au-coeur-de-l-ere-pi.html"
-    },
-    {
-     "date": "2026-11-18",
-     "source": "PR Newswire",
-     "texte": "Visa déploie en Asie-Pacifique sa Visa Threat Intelligence Platform, qui aide les institutions financières à repérer les cybermenaces menant à la fraude, notamment les identifiants de paiement compromis enrichis des données VisaNet. Selon une étude Forrester pour Visa, 60 % des dirigeants constatent une fraude plus sophistiquée.",
-     "url": "https://www.prnewswire.com/apac/news-releases/visa-launches-threat-intelligence-platform-to-strengthen-cyber-and-fraud-defense-302942308.html"
     }
    ],
    "fonctionnement": "Des modèles d'apprentissage automatique analysent chaque transaction (montant, lieu, appareil, habitudes du client) et attribuent un score de risque en quelques millisecondes. Les réseaux partagent aussi des renseignements sur les menaces entre banques.",
@@ -4104,6 +4263,12 @@
    "client": "Le client fait passer son argent de son compte bancaire à son wallet (et inversement) en quelques secondes depuis son téléphone, et peut payer chez un commerçant équipé d'un TPE bancaire avec son mobile money.",
    "exemples": [
     {
+     "date": "2026-11-30",
+     "source": "The Paypers",
+     "texte": "AXIAN modernise avec Huawei les plateformes Mixx et MVola pour tripler leur capacité de transactions.",
+     "url": "https://thepaypers.com/fintech/news/axian-digibank-fintech-taps-huawei-for-mobile-money-platforms"
+    },
+    {
      "date": "2026-11-11",
      "source": "Tech-ish",
      "texte": "Les clients Airtel Money au Kenya peuvent virer de l'argent de leur portefeuille vers les comptes de 30 banques, Sacco et microfinances via le réseau Pesalink, depuis l'appli ou le *334#.",
@@ -4120,12 +4285,6 @@
      "source": "GlobeNewswire",
      "texte": "Au Nigeria, OPay permet désormais le prélèvement récurrent depuis le wallet",
      "url": "https://www.globenewswire.com/news-release/2026/10/22/3386311/0/en/ebanx-is-the-first-global-payments-company-to-launch-recurring-payments-through-opay-in-nigeria.html"
-    },
-    {
-     "date": "2026-10-15",
-     "source": "Actualite.cd",
-     "texte": "À Kinshasa, Ecobank permet aux clients de payer chez les commerçants équipés de ses terminaux directement depuis leur wallet Airtel Money, Orange Money, M-Pesa ou Afri Money.",
-     "url": "https://actualite.cd/2026/10/15/kinshasa-ecobank-lance-momo-un-service-de-paiement-les-portefeuilles-mobile-money"
     }
    ],
    "fonctionnement": "La banque relie son système à celui de l'opérateur de mobile money, en direct ou via PI-SPI. Le client associe une fois son compte à son numéro de téléphone, puis initie les transferts par application ou USSD ; côté marchand, le TPE déclenche une demande de paiement que le client valide sur son wallet.",
@@ -4405,6 +4564,12 @@
    "client": "Le client paie en approchant son téléphone ou sa montre du terminal, sans sortir sa carte, et achète en ligne sans saisir son numéro de carte.",
    "exemples": [
     {
+     "date": "2026-12-01",
+     "source": "The Thaiger",
+     "texte": "À Bangkok, l'Airport Rail Link accepte Google Wallet et Samsung Wallet aux portiques sans contact depuis le 1er décembre.",
+     "url": "https://thethaiger.com/news/bangkok/airport-rail-link-adds-tap-to-pay-by-phone-from-december-1"
+    },
+    {
      "date": "2026-11-26",
      "source": "The Paypers",
      "texte": "La Banque centrale d'Égypte ouvre la tokenisation des cartes sur Android : paiement en magasin et en ligne avec la biométrie, après Apple Pay lancé fin 2024.",
@@ -4421,12 +4586,6 @@
      "source": "PR Newswire",
      "texte": "UnionPay International et Transsion ajoutent les cartes UnionPay au T Wallet des téléphones TECNO, Infinix et itel, avec un premier lancement au Pakistan avec Allied Bank en novembre 2026 pour payer en NFC sur les terminaux. Le QR et le paiement in-app suivront, ainsi que d'autres pays.",
      "url": "https://prnewswire.com/ae/news-releases/unionpay-international-and-transsion-announce-global-partnership-to-bring-unionpay-payments-to-t-wallet-debuting-in-pakistan-302945579.html"
-    },
-    {
-     "date": "2026-11-17",
-     "source": "Google",
-     "texte": "Google ouvre son portefeuille aux utilisateurs d'iPhone américains : cartes pour payer en ligne avec Google Pay, cartes de fidélité, billets, et achats réalisés par des agents IA.",
-     "url": "https://blog.google/products-and-platforms/platforms/google-pay/wallet-available-ios-united-states/"
     }
    ],
    "fonctionnement": "Le numéro de carte est remplacé par un « token », un numéro de substitution lié à un appareil ou à un commerçant. Chaque paiement génère un cryptogramme unique : un token volé ne sert à rien ailleurs. Les wallets comme Apple Pay ou Google Pay reposent sur ce mécanisme.",
@@ -4654,7 +4813,7 @@
   {
    "id": "2027-07-01-bce-pilote-euro-numerique",
    "date": "2027-07-01",
-   "detail": "La BCE prévoit de lancer un pilote de 12 mois au second semestre 2027 (date exacte non fixée).",
+   "detail": "La BCE prévoit un pilote de 12 mois au second semestre 2027 ; selon les informations du 1er décembre 2026, il démarrerait en septembre 2027 avec environ 40 000 employés de l'Eurosystème (date exacte non fixée).",
    "source": "BCE",
    "titre": "Pilote de l'euro numérique",
    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html"
