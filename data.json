@@ -1,5 +1,5 @@
 {
- "derniereMaj": "2026-12-02T05:50:00Z",
+ "derniereMaj": "2026-12-05T05:43:00Z",
  "synthese": {
   "maj": "2026-11-30T05:42:16Z",
   "periode": "Semaine du 30 novembre 2026",
@@ -14,6 +14,177 @@
   "titre": "Le paiement mobile tokenisé gagne l'Afrique, la confiance devient un service"
  },
  "articles": [
+  {
+   "id": "2026-12-04-amex-chatgpt-wallet-plus",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-04",
+   "resume": "American Express et OpenAI ouvrent ChatGPT Wallet aux abonnés ChatGPT Plus américains titulaires d'une carte Amex, après un lancement réservé à l'offre Pro en novembre. L'assistant trouve les produits et prépare la commande, mais le client valide chaque achat, payé avec une carte tokenisée.",
+   "retenir": "Le paiement par assistant IA passe d'une offre premium à des millions d'utilisateurs : les émetteurs doivent pouvoir tokeniser leurs cartes pour ces agents.",
+   "source": "The Paypers",
+   "techno": "commerce-agentique",
+   "theme": "IA & commerce",
+   "titre": "Amex étend ChatGPT Wallet aux abonnés ChatGPT Plus",
+   "url": "https://thepaypers.com/payments/news/chatgpt-wallet-rolls-out-to-more-american-express-cardholders",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-04-amex-transport-sans-contact",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-04",
+   "resume": "American Express indique que 77 % de ses transactions dans les transports en 2025 ont été réglées en sans contact, et que ces voyageurs dépensent 9 à 11 % de plus chez les commerçants locaux. Le paiement par carte ou téléphone est accepté dans plus de 800 réseaux de transport.",
+   "retenir": "Le transport est une porte d'entrée vers le sans contact au quotidien : un partenariat avec un réseau de bus ou de taxis peut faire décoller l'usage des cartes d'une banque.",
+   "source": "Payments Dive",
+   "techno": "tokenisation",
+   "theme": "Cartes",
+   "titre": "Amex : 77 % des paiements de transport se font désormais en sans contact",
+   "url": "https://www.paymentsdive.com/news/amex-touts-transit-payments/876430/",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-04-moneyhash-paystack",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-04",
+   "resume": "La plateforme d'orchestration MoneyHash s'associe à Paystack : une seule intégration permet aux marchands d'utiliser ses services en Afrique du Sud, au Nigeria, au Ghana, au Kenya et en Côte d'Ivoire. L'orchestrateur choisit le meilleur prestataire pour chaque paiement.",
+   "retenir": "L'orchestration des paiements arrive dans l'UEMOA : les acquéreurs bancaires doivent être raccordables à ces plateformes pour rester dans la boucle.",
+   "source": "The Paypers",
+   "techno": "finance-embarquee",
+   "theme": "IA & commerce",
+   "titre": "MoneyHash donne accès à Paystack dans cinq pays africains, dont la Côte d'Ivoire",
+   "url": "https://thepaypers.com/payments/news/moneyhash-partners-with-paystack-to-expand-payments-across-africa",
+   "zone": "Afrique"
+  },
+  {
+   "id": "2026-12-04-pispi-13-milliards-jour",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-04",
+   "essentiel": true,
+   "pourquoi": "Au Bénin, une seule banque propose aujourd'hui aux entreprises de brancher leur caisse ou leur comptabilité sur PI-SPI : votre banque peut être la deuxième et capter les paiements des commerçants et des PME.",
+   "resume": "Selon la BCEAO, PI-SPI traite désormais environ 250 000 paiements interopérables par jour, pour plus de 13 milliards FCFA, et près de 60 % des opérations ne dépassent pas 8 000 FCFA. La liste au 1er décembre compte 43 API Business homologuées dans l'Union (14 en Côte d'Ivoire, 13 au Sénégal), mais Ecobank reste la seule banque béninoise.",
+   "retenir": "Le paiement instantané devient un usage quotidien de petits montants : les banques qui ouvrent vite leurs API aux entreprises prendront les flux de paiement professionnels.",
+   "source": "Bénin Web TV",
+   "techno": "pi-spi",
+   "theme": "Paiement instantané",
+   "titre": "PI-SPI : 250 000 paiements et plus de 13 milliards FCFA par jour, 43 API Business homologuées",
+   "url": "https://beninwebtv.bj/pi-spi-13-milliards-fcfa-paiements-instantanes-uemoa-decembre-2026/",
+   "zone": "UEMOA"
+  },
+  {
+   "id": "2026-12-04-togo-bdm-api-pispi",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-04",
+   "resume": "Au Togo, la succursale de la Banque de Développement du Mali obtient l'homologation de son API Business PI-SPI, ce qui porte à deux le nombre de banques du pays capables de connecter les outils des entreprises au paiement instantané. Fin octobre, PI-SPI totalisait près de 15 milliards FCFA et 163 000 opérations au Togo.",
+   "retenir": "L'homologation des API entreprises devient un argument commercial visible dans la presse : les banques en retard se voient citées.",
+   "source": "Togo First",
+   "techno": "pi-spi",
+   "theme": "Paiement instantané",
+   "titre": "Togo : la BDM rejoint Ecobank parmi les banques dotées d'une API PI-SPI homologuée",
+   "url": "https://www.togofirst.com/fr/finance/0412-20863-togo-la-bdm-rejoint-ecobank-parmi-les-banques-dotees-d-une-api-homologuee-pour-pi-spi",
+   "zone": "UEMOA"
+  },
+  {
+   "id": "2026-12-03-airwallex-cartes-bancaires",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-03",
+   "resume": "La fintech Airwallex rejoint le réseau CB : ses clients professionnels peuvent accepter les cartes CB et faire passer les cartes co-badgées par le réseau domestique, moins coûteux. Elle prévoit d'investir 71 millions d'euros en France sur cinq ans.",
+   "retenir": "Les fintechs se raccordent aux réseaux domestiques pour réduire les coûts : le GIM-UEMOA pourrait suivre la même logique avec les acteurs régionaux.",
+   "source": "The Paypers",
+   "techno": "finance-embarquee",
+   "theme": "Cartes",
+   "titre": "France : Airwallex se connecte au réseau Cartes Bancaires",
+   "url": "https://thepaypers.com/payments/news/airwallex-joins-the-cartes-bancaires-cb-network-in-france",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-03-bce-epc-euro-numerique-standards",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-03",
+   "resume": "La BCE et le Conseil européen des paiements ont signé un accord pour réutiliser leurs standards dans l'euro numérique : paiement par QR code, vérification du nom du bénéficiaire, et étude de la demande de paiement SEPA. Ils s'ajoutent aux standards de carte sans contact déjà retenus.",
+   "retenir": "Une monnaie numérique de banque centrale se construit sur les standards existants : une MNBC de la BCEAO s'appuierait probablement sur PI-SPI et le QR commun.",
+   "source": "BCE",
+   "techno": "cbdc",
+   "theme": "Régulation",
+   "titre": "Euro numérique : la BCE reprendra les standards européens pour le QR code et la vérification du bénéficiaire",
+   "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-03-carrefour-wero",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-03",
+   "resume": "Le portefeuille européen Wero, basé sur le virement instantané, est accepté par Carrefour pour les commandes non alimentaires de Carrefour Drive, grâce à MarketPay. Le paiement en magasin est prévu en 2027.",
+   "retenir": "Un grand distributeur adopte un paiement instantané bancaire : le même chemin attend PI-SPI chez les enseignes de l'UEMOA.",
+   "source": "The Paypers",
+   "techno": "instantane-monde",
+   "theme": "Paiement instantané",
+   "titre": "France : Carrefour accepte Wero pour ses commandes en ligne",
+   "url": "https://thepaypers.com/payments/news/carrefour-adds-wero-payments-to-its-drive-service-with-marketpay",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-03-epc-rapport-fraude-2026",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-03",
+   "resume": "Le Conseil européen des paiements décrit des fraudes qui combinent ingénierie sociale, IA, logiciels malveillants mobiles et détournement de l'authentification. Parmi les techniques citées : faux conseillers bancaires, QR codes piégés, fraude à l'enrôlement des cartes dans les wallets et relais NFC.",
+   "retenir": "La fraude à l'enrôlement dans les wallets et les faux QR visent précisément les nouveaux moyens de paiement : à intégrer dans les contrôles des banques qui les lancent.",
+   "source": "The Paypers",
+   "techno": "fraude-ia",
+   "theme": "Sécurité & fraude",
+   "titre": "Rapport EPC 2026 : l'IA et l'usurpation d'identité redessinent la fraude aux paiements",
+   "url": "https://thepaypers.com/fraud-and-fincrime/news/epc-report-finds-ai-and-impersonation-are-reshaping-payment-fraud",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-03-picpay-carte-credit-ados",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-03",
+   "resume": "PicPay propose une carte de crédit aux adolescents dont la limite, jusqu'à 5 000 réais, dépend de ce qu'ils ont épargné dans leur tirelire numérique ; l'argent réservé continue de rapporter des intérêts. Les parents suivent les dépenses depuis l'espace famille.",
+   "retenir": "Une carte jeune adossée à l'épargne attire une clientèle future tout en limitant le risque : une idée transposable aux cartes prépayées jeunes de l'UEMOA.",
+   "source": "The Paypers",
+   "techno": "prepayee-ciblee",
+   "theme": "Crédit & BNPL",
+   "titre": "Brésil : PicPay lance une carte de crédit pour les 16-17 ans adossée à leur épargne",
+   "url": "https://thepaypers.com/payments/news/picpay-launches-credit-card-for-teenagers-with-savings-backed-limits",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-03-toss-bank-apple-pay",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-03",
+   "resume": "Toss Bank permet désormais d'ajouter ses cartes de débit à Apple Pay, pour payer sans contact en Corée et à l'étranger, ainsi qu'en ligne. C'est le troisième acteur coréen à le faire, deux semaines après KakaoBank.",
+   "retenir": "Dès qu'une banque ouvre Apple Pay, ses concurrentes suivent en quelques semaines : se préparer à la tokenisation iPhone avant l'ouverture du marché évite d'être distancé.",
+   "source": "Seoul Economic Daily",
+   "techno": "tokenisation",
+   "theme": "Wallets & tokenisation",
+   "titre": "Corée : Toss Bank lance Apple Pay sur ses cartes de débit",
+   "url": "https://en.sedaily.com/finance/2026/12/03/toss-bank-launches-apple-pay-for-debit-cards",
+   "zone": "International"
+  },
+  {
+   "id": "2026-12-02-pesalink-api-fintechs",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-02",
+   "resume": "Le réseau interbancaire kényan PesaLink ouvre son API aux fintechs, qui pourront envoyer et recevoir de l'argent depuis les comptes bancaires et SACCO sans passer par M-Pesa. Les virements sont gratuits sous 1 000 shillings et le réseau traite en moyenne 4 milliards de shillings par jour, en hausse de 41 %.",
+   "retenir": "Un système instantané bancaire ouvert aux fintechs par API, c'est le chemin que PI-SPI emprunte aussi : les banques qui servent ces fintechs gagneront les flux.",
+   "source": "Techpoint Africa",
+   "techno": "open-banking",
+   "theme": "Open banking",
+   "titre": "Kenya : PesaLink ouvre son réseau aux fintechs pour concurrencer M-Pesa",
+   "url": "https://techpoint.africa/insight/techpoint-digest-1489/",
+   "zone": "Afrique"
+  },
+  {
+   "id": "2026-12-02-unionpay-cmi-maroc-sans-contact",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-02",
+   "resume": "UnionPay International s'associe au Centre Monétique Interbancaire marocain pour accepter le paiement sans contact sur plus de 80 000 terminaux de paiement. Les porteurs UnionPay peuvent payer en approchant leur carte ou avec UnionPay Mobile Pay dans les hôtels, restaurants, commerces et boutiques hors taxes.",
+   "retenir": "Accepter les cartes et wallets chinois devient un argument pour attirer touristes et clientèle d'affaires chez les commerçants équipés.",
+   "source": "TechAfrica News",
+   "techno": "tokenisation",
+   "theme": "Cartes",
+   "titre": "Maroc : UnionPay et le CMI ouvrent le sans contact sur plus de 80 000 terminaux",
+   "url": "https://techafricanews.com/2026/12/02/unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco/",
+   "zone": "Afrique"
+  },
   {
    "id": "2026-12-01-bangkok-airport-rail-link-wallet",
    "ajoute": "2026-12-02T05:45:00Z",
@@ -54,6 +225,19 @@
    "zone": "International"
   },
   {
+   "id": "2026-12-01-fednow-intermediaires-transfrontalier",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-01",
+   "resume": "La Réserve fédérale a adopté le 1er décembre une règle qui permet aux banques d'utiliser des intermédiaires dans FedNow, notamment des correspondants pour la partie internationale d'un paiement. La règle entre en vigueur 30 jours après sa publication officielle du 4 décembre.",
+   "retenir": "Les systèmes instantanés nationaux s'ouvrent au transfrontalier : c'est aussi l'étape suivante annoncée pour PI-SPI entre pays et avec PAPSS.",
+   "source": "Réserve fédérale",
+   "techno": "instantane-monde",
+   "theme": "Paiement instantané",
+   "titre": "États-Unis : FedNow ouvert aux banques intermédiaires et aux paiements transfrontaliers",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "zone": "International"
+  },
+  {
    "id": "2026-12-01-fintechs-africaines-credit-pme",
    "ajoute": "2026-12-02T05:45:00Z",
    "date": "2026-12-01",
@@ -64,6 +248,21 @@
    "theme": "Crédit & BNPL",
    "titre": "Les fintechs africaines élargissent leurs services, mais prêtent encore peu aux PME",
    "url": "https://www.osiris.sn/les-fintechs-africaines-diversifient-leurs-services-mais-le-credit-aux-pme.html",
+   "zone": "Afrique"
+  },
+  {
+   "id": "2026-12-01-ghana-task-force-cyber",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-12-01",
+   "essentiel": true,
+   "pourquoi": "Le Ghana montre ce qui peut arriver à une place financière voisine : vérifiez que votre banque sait détecter des attaques automatisées simultanées et réagir en quelques heures, y compris sur les canaux reliés au mobile money.",
+   "resume": "Après des cyberattaques en série contre des institutions financières, signalées fin novembre par la Banque du Ghana, le gouvernement a créé le 1er décembre une task force réunissant la banque centrale, GhIPSS, MTN MoMo, Telecel Cash et les services de sécurité. En attendant, les plafonds quotidiens des comptes bancaires et mobile money ont été temporairement abaissés et une cellule de réponse 24h/24 mise en place.",
+   "retenir": "Une attaque coordonnée peut obliger à réduire les plafonds de toute une place : un plan de réponse prêt à l'emploi et des outils de détection en temps réel deviennent indispensables.",
+   "source": "Osiris (Agence Ecofin)",
+   "techno": "fraude-ia",
+   "theme": "Sécurité & fraude",
+   "titre": "Ghana : une task force nationale après des attaques en « essaim d'agents » contre banques et mobile money",
+   "url": "https://www.osiris.sn/face-aux-piratages-financiers-le-ghana-lance-une-enquete-nationale-et-renforce.html",
    "zone": "Afrique"
   },
   {
@@ -95,6 +294,19 @@
    "zone": "Afrique"
   },
   {
+   "id": "2026-11-30-bceao-imf-pispi-juin-2027",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-11-30",
+   "resume": "Lors de la rencontre annuelle de la Commission bancaire, le gouverneur de la BCEAO a demandé aux dirigeants des grandes institutions de microfinance d'ouvrir les services PI-SPI à leur clientèle d'ici le 30 juin 2027. Banques, émetteurs de monnaie électronique et établissements de paiement devaient l'avoir fait au 30 septembre 2026.",
+   "retenir": "Les clients des microfinances, souvent ruraux, vont rejoindre l'écosystème instantané : c'est un nouveau flux à capter et un nouveau partenaire potentiel pour les banques.",
+   "source": "Socialnetlink",
+   "techno": "pi-spi",
+   "theme": "Régulation",
+   "titre": "La BCEAO demande aux grandes microfinances d'ouvrir PI-SPI à leurs clients avant le 30 juin 2027",
+   "url": "https://www.socialnetlink.org/2026/12/04/bceao-microfinance-pi-spi-juin-2027/",
+   "zone": "UEMOA"
+  },
+  {
    "id": "2026-11-30-bvnk-mcp-assistants-ia",
    "ajoute": "2026-12-02T05:45:00Z",
    "date": "2026-11-30",
@@ -106,6 +318,19 @@
    "titre": "BVNK ouvre son portail marchand aux assistants IA, en lecture seule",
    "url": "https://thepaypers.com/payments/news/bvnk-launches-read-only-mcp-connection-for-merchant-portal",
    "zone": "International"
+  },
+  {
+   "id": "2026-11-30-nigeria-stablecoin-retenue",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-11-30",
+   "resume": "Un règlement signé le 30 novembre par le ministre nigérian des Finances exonère les paiements en stablecoins de retenue à la source à partir du 1er janvier 2027. Reste à préciser si tous les stablecoins sont concernés ou seulement ceux adossés au naira, comme le cNGN.",
+   "retenir": "Le Nigeria traite désormais le stablecoin comme un moyen de paiement ordinaire : un signal à suivre pour les flux commerciaux entre le Bénin et son voisin.",
+   "source": "Techpoint Africa",
+   "techno": "stablecoins",
+   "theme": "Crypto & stablecoins",
+   "titre": "Nigeria : les paiements en stablecoins exonérés de retenue à la source dès 2027",
+   "url": "https://techpoint.africa/insight/techpoint-digest-1488/",
+   "zone": "Afrique"
   },
   {
    "id": "2026-11-30-papa-johns-truelayer-agent-vrp",
@@ -134,6 +359,19 @@
    "titre": "PosteFinances Sénégal choisit PaySky pour lancer une super-application bancaire",
    "url": "https://www.osiris.sn/postefinances-senegal-choisit-l-egyptien-paysky-pour-lancer-sa-super.html",
    "zone": "UEMOA"
+  },
+  {
+   "id": "2026-11-30-unionpay-chamsswitch-nigeria",
+   "ajoute": "2026-12-05T06:00:00Z",
+   "date": "2026-11-30",
+   "resume": "UnionPay International a signé avec ChamsSwitch pour que les banques et prestataires utilisant son infrastructure proposent l'acceptation UnionPay aux marchands en ligne, notamment dans le voyage, l'hôtellerie et l'export. L'objectif est d'accompagner la hausse des échanges entre le Nigeria et la Chine.",
+   "retenir": "Le commerce avec la Chine pousse les réseaux chinois à chercher des partenaires techniques locaux : une piste d'acceptation à étudier pour les marchands importateurs.",
+   "source": "tech.africa",
+   "techno": "transferts-internationaux",
+   "theme": "Cartes",
+   "titre": "Nigeria : UnionPay s'appuie sur ChamsSwitch pour l'acceptation en ligne",
+   "url": "https://tech.africa/unionpay-nigeria-chamsswitch-djibouti-cards/",
+   "zone": "Afrique"
   },
   {
    "id": "2026-11-30-unionpay-djibouti-east-africa-bank",
@@ -1744,8 +1982,6 @@
    "id": "2026-11-03-pispi-premiers-jours",
    "ajoute": "2026-11-04T05:41:00Z",
    "date": "2026-11-03",
-   "essentiel": true,
-   "pourquoi": "Vos clients vont vous appeler pour des transferts bancaires vers wallet qui échouent : c'est le moment de vérifier vos alias, vos messages d'erreur et le discours de vos conseillers, avant que la réforme n'abîme la confiance.",
    "resume": "Des transferts échouent depuis le 2 novembre, avec des débits sans crédit entre Orange Money et Wave et des difficultés sur les alias. Plusieurs usagers sénégalais signalent aussi des envois en échec depuis leur compte bancaire vers Wave ou Orange Money.",
    "retenir": "Préparez un parcours de réclamation clair : un débit sans crédit se gère en heures, pas en jours.",
    "source": "Launch Base Africa",
@@ -1759,8 +1995,6 @@
    "id": "2026-11-03-samsung-pay-maroc",
    "ajoute": "2026-11-07T06:00:00Z",
    "date": "2026-11-03",
-   "essentiel": true,
-   "pourquoi": "Après le Nigeria (Google Pay), c'est un pays francophone qui ouvre Samsung Pay : votre banque peut préparer dès maintenant la tokenisation de ses cartes pour être prête quand ces wallets viendront dans l'UEMOA.",
    "resume": "Mastercard accompagne le lancement de Samsung Pay au Maroc, d'abord chez Attijariwafa bank et l'offre Simple, pour payer sans contact avec un smartphone Galaxy. La carte est remplacée par un jeton sécurisé dans le téléphone.",
    "retenir": "Un nouveau marché africain francophone ouvre les wallets de constructeurs : une banque prête côté tokenisation peut suivre vite.",
    "source": "Mastercard / Hespress",
@@ -1890,8 +2124,6 @@
    "id": "2026-11-02-pispi-en-vigueur",
    "ajoute": "2026-11-02T05:44:00Z",
    "date": "2026-11-02",
-   "essentiel": true,
-   "pourquoi": "C'est le jour où la règle s'applique à votre banque : vos clients comparent dès maintenant les frais et les parcours banque-wallet. Un point rapide sur les réclamations de cette première semaine vous donnerait une longueur d'avance en réunion.",
    "resume": "Depuis ce 2 novembre, les transferts interopérables passent par PI-SPI, le solde autorisé double à 4 millions FCFA et les envois nationaux sont gratuits jusqu'à 8 000 FCFA par jour. Coris Bank, Ecobank, UBA, BOA, Wave, Orange Money ou Kkiapay ont communiqué sur ces règles.",
    "retenir": "La gratuité et les plafonds sont désormais la référence du marché : chaque banque doit vérifier ses canaux et expliquer clairement sa grille au-delà du seuil gratuit.",
    "source": "Linfodrome",
@@ -1918,8 +2150,6 @@
    "id": "2026-11-02-thunes-unionpay-chine",
    "ajoute": "2026-11-09T05:43:50Z",
    "date": "2026-11-02",
-   "essentiel": true,
-   "pourquoi": "Vos clients importateurs paient beaucoup la Chine : un virement instantané vers la carte UnionPay du fournisseur, avec l'Afrique en corridor prioritaire, est une offre à étudier avec votre réseau de transfert.",
    "resume": "Les membres du réseau Thunes peuvent désormais envoyer instantanément jusqu'à 10 000 dollars par jour et par bénéficiaire vers les cartes UnionPay de 79 banques chinoises, via une seule API. L'Afrique figure parmi les corridors prioritaires.",
    "retenir": "Payer un fournisseur chinois devient instantané via la carte du bénéficiaire : une alternative au virement SWIFT classique pour vos clients importateurs.",
    "source": "The Paypers",
@@ -3884,6 +4114,12 @@
    "client": "Une monnaie émise directement par la banque centrale, utilisable sur téléphone comme des espèces numériques.",
    "exemples": [
     {
+     "date": "2026-12-03",
+     "source": "BCE",
+     "texte": "La BCE et le Conseil européen des paiements ont signé un accord pour réutiliser leurs standards dans l'euro numérique : paiement par QR code, vérification du nom du bénéficiaire, et étude de la demande de paiement SEPA. Ils s'ajoutent aux standards de carte sans contact déjà retenus.",
+     "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261203.en.html"
+    },
+    {
      "date": "2026-12-01",
      "source": "FinScans",
      "texte": "130 institutions candidates pour tester des usages de l'euro numérique ; pilote prévu en septembre 2027 avec 40 000 employés de l'Eurosystème.",
@@ -3900,12 +4136,6 @@
      "source": "FF News",
      "texte": "International.",
      "url": "https://ffnews.com/news/ecb-selects-nexi-and-deutsche-telekom-to-provide-the-digital-euro-network-s-fb88ce2f"
-    },
-    {
-     "date": "2026-10-24",
-     "source": "CryptoTicker",
-     "texte": "La BCE lance l'appel aux e-commerçants (clôture le 27 octobre 2026) pour le pilote de l'euro numérique, prévu sur 12 mois à partir du second semestre 2027.",
-     "url": "https://cryptoticker.io/en/digital-euro-pilot-how-to-take-part/"
     }
    ],
    "fonctionnement": "La banque centrale émet une version numérique de sa monnaie. Les banques la distribuent dans des portefeuilles. Elle peut fonctionner hors ligne et coexiste avec les billets.",
@@ -3926,6 +4156,12 @@
    "client": "Un assistant IA trouve un produit, le commande et le paie pour le client, selon des règles et des plafonds que le client a fixés.",
    "exemples": [
     {
+     "date": "2026-12-04",
+     "source": "The Paypers",
+     "texte": "American Express et OpenAI ouvrent ChatGPT Wallet aux abonnés ChatGPT Plus américains titulaires d'une carte Amex, après un lancement réservé à l'offre Pro en novembre. L'assistant trouve les produits et prépare la commande, mais le client valide chaque achat, payé avec une carte tokenisée.",
+     "url": "https://thepaypers.com/payments/news/chatgpt-wallet-rolls-out-to-more-american-express-cardholders"
+    },
+    {
      "date": "2026-12-01",
      "source": "PR Newswire",
      "texte": "En Thaïlande, Mastercard et Krungthai Bank font régler les achats d'agents IA directement depuis le compte bancaire, en temps réel via PromptPay.",
@@ -3942,12 +4178,6 @@
      "source": "Swace News",
      "texte": "Agnic et GoBTC Pay réalisent un premier achat payé en bitcoin par un agent IA dans ChatGPT, validé par l'acheteur dans la conversation.",
      "url": "https://www.swacenews.com/2026/11/25/agnic-ai-and-gobtc-pay-bring-bitcoin-to-ai-agent-checkout-with-a-live-mainnet-purchase-in-chatgpt/"
-    },
-    {
-     "date": "2026-11-24",
-     "source": "The Paypers",
-     "texte": "En Inde, Cashfree Wallet laisse des agents IA payer pour le client selon un budget, un nombre de paiements et une durée qu'il fixe, sans jamais voir ses données de paiement ; plus de 100 agents l'ont intégré.",
-     "url": "https://thepaypers.com/payments/news/cashfree-launches-cashfree-wallet-to-let-ai-agents-make-payments"
     }
    ],
    "fonctionnement": "Les réseaux créent des tokens dédiés aux agents IA, avec des limites (montant, marchands autorisés) et une preuve que le client a donné son accord. Le commerçant sait qu'un agent agit au nom d'un client vérifié.",
@@ -4013,6 +4243,18 @@
    "client": "Le client ou le petit commerçant obtient un petit crédit ou un découvert directement dans son application de paiement, sans dossier ni agence, et rembourse automatiquement sur ses prochains encaissements.",
    "exemples": [
     {
+     "date": "2026-12-04",
+     "source": "The Paypers",
+     "texte": "La plateforme d'orchestration MoneyHash s'associe à Paystack : une seule intégration permet aux marchands d'utiliser ses services en Afrique du Sud, au Nigeria, au Ghana, au Kenya et en Côte d'Ivoire. L'orchestrateur choisit le meilleur prestataire pour chaque paiement.",
+     "url": "https://thepaypers.com/payments/news/moneyhash-partners-with-paystack-to-expand-payments-across-africa"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "The Paypers",
+     "texte": "La fintech Airwallex rejoint le réseau CB : ses clients professionnels peuvent accepter les cartes CB et faire passer les cartes co-badgées par le réseau domestique, moins coûteux. Elle prévoit d'investir 71 millions d'euros en France sur cinq ans.",
+     "url": "https://thepaypers.com/payments/news/airwallex-joins-the-cartes-bancaires-cb-network-in-france"
+    },
+    {
      "date": "2026-11-30",
      "source": "Osiris",
      "texte": "PosteFinances Sénégal lance avec PaySky une super-app réunissant paiement, transfert, micro-épargne, micro-assurance et commerce.",
@@ -4023,18 +4265,6 @@
      "source": "TechAfrica News",
      "texte": "Airtel Money passe au Malawi et en Tanzanie sur la plateforme mobiquity Pay de Comviva, avec un menu USSD simplifié pour les téléphones basiques et un lancement plus rapide de nouveaux produits. Elle doit ensuite porter le crédit digital, l'assurance, le paiement marchand et les versements publics.",
      "url": "https://techafricanews.com/2026/11/20/airtel-money-upgrades-mobile-money-platform-malawi-tanzania/"
-    },
-    {
-     "date": "2026-11-19",
-     "source": "Agence Ecofin",
-     "texte": "En Zambie, Airtel mise sur son portefeuille mobile pour permettre au grand public d'investir en Bourse. Le wallet devient une porte d'entrée vers l'épargne et les placements, au-delà du paiement.",
-     "url": "https://www.agenceecofin.com/actualites-numerique/1911-143583-zambie-airtel-mise-sur-le-mobile-money-pour-democratiser-l-investissement-en-bourse"
-    },
-    {
-     "date": "2026-11-17",
-     "source": "PYMNTS",
-     "texte": "PaysafeGo permet à une entreprise de proposer un wallet à sa marque, intégré par API ou hébergé en co-marquage.",
-     "url": "https://www.pymnts.com/digital-payments/2026/paysafe-debuts-tool-to-help-businesses-launch-digital-wallets/"
     }
    ],
    "fonctionnement": "L'opérateur ou la banque analyse l'historique des paiements reçus et envoyés dans le wallet pour fixer un plafond. Le crédit est proposé au moment du besoin (payer un fournisseur, une course, un achat) et le remboursement est prélevé sur les flux entrants.",
@@ -4057,28 +4287,28 @@
    "client": "Le client est mieux protégé : une transaction suspecte est bloquée ou vérifiée en temps réel, sans gêner les paiements normaux.",
    "exemples": [
     {
+     "date": "2026-12-03",
+     "source": "The Paypers",
+     "texte": "Le Conseil européen des paiements décrit des fraudes qui combinent ingénierie sociale, IA, logiciels malveillants mobiles et détournement de l'authentification. Parmi les techniques citées : faux conseillers bancaires, QR codes piégés, fraude à l'enrôlement des cartes dans les wallets et relais NFC.",
+     "url": "https://thepaypers.com/fraud-and-fincrime/news/epc-report-finds-ai-and-impersonation-are-reshaping-payment-fraud"
+    },
+    {
      "date": "2026-12-01",
      "source": "Payments Dive",
      "texte": "BioCatch (Visa) alerte sur les faux sites fabriqués par IA et les agents utilisés pour ouvrir des comptes sous fausse identité.",
      "url": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/"
     },
     {
+     "date": "2026-12-01",
+     "source": "Osiris (Agence Ecofin)",
+     "texte": "Après des cyberattaques en série contre des institutions financières, signalées fin novembre par la Banque du Ghana, le gouvernement a créé le 1er décembre une task force réunissant la banque centrale, GhIPSS, MTN MoMo, Telecel Cash et les services de sécurité. En attendant, les plafonds quotidiens des comptes bancaires et mobile money ont été temporairement abaissés et une cellule de réponse 24h/24 mise en place.",
+     "url": "https://www.osiris.sn/face-aux-piratages-financiers-le-ghana-lance-une-enquete-nationale-et-renforce.html"
+    },
+    {
      "date": "2026-11-23",
      "source": "Techpoint Africa",
      "texte": "OPay lance Shield Pay au Nigeria : l'argent de l'acheteur reste bloqué jusqu'à ce que le vendeur remplisse les conditions convenues.",
      "url": "https://techpoint.africa/brandpress/opay-introduces-shield-pay-helping-nigerians-trade-with-confidence/"
-    },
-    {
-     "date": "2026-11-19",
-     "source": "TechAfrica News",
-     "texte": "Mastercard introduit pour la première fois dans la région EEMEA Identity Insights, qui fournit des scores de risque combinant données d'identité, d'appareil et de paiement du réseau. L'outil s'intègre aux processus existants d'ouverture de compte digitale et de contrôle des transactions.",
-     "url": "https://techafricanews.com/2026/11/19/mastercard-launches-identity-insights-eemea-fraud-prevention/"
-    },
-    {
-     "date": "2026-11-19",
-     "source": "OSIRIS",
-     "texte": "Le 9e Salon monétique régional du GIM-UEMOA s'est tenu les 19 et 20 novembre à Dakar sur le thème « Paiements dans l'UEMOA : innovation et sécurité ». La BCEAO y a rappelé que l'IA serait utilisée dans 55 % des cyberattaques en Afrique selon Interpol, et que PI-SPI réunit 175 participants.",
-     "url": "https://www.osiris.sn/salon-monetique-regional-a-dakar-la-securite-des-paiements-au-coeur-de-l-ere-pi.html"
     }
    ],
    "fonctionnement": "Des modèles d'apprentissage automatique analysent chaque transaction (montant, lieu, appareil, habitudes du client) et attribuent un score de risque en quelques millisecondes. Les réseaux partagent aussi des renseignements sur les menaces entre banques.",
@@ -4102,6 +4332,18 @@
    "client": "Au Brésil et en Inde, payer par QR code ou alias depuis son compte est devenu plus courant que la carte.",
    "exemples": [
     {
+     "date": "2026-12-03",
+     "source": "The Paypers",
+     "texte": "Le portefeuille européen Wero, basé sur le virement instantané, est accepté par Carrefour pour les commandes non alimentaires de Carrefour Drive, grâce à MarketPay. Le paiement en magasin est prévu en 2027.",
+     "url": "https://thepaypers.com/payments/news/carrefour-adds-wero-payments-to-its-drive-service-with-marketpay"
+    },
+    {
+     "date": "2026-12-01",
+     "source": "Réserve fédérale",
+     "texte": "La Réserve fédérale a adopté le 1er décembre une règle qui permet aux banques d'utiliser des intermédiaires dans FedNow, notamment des correspondants pour la partie internationale d'un paiement. La règle entre en vigueur 30 jours après sa publication officielle du 4 décembre.",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    },
+    {
      "date": "2026-11-20",
      "source": "Financial Afrik",
      "texte": "Selon le rapport SIIPS 2026 d'AfricaNenda, lancé le 19 novembre à Maurice, les systèmes de paiement instantané africains ont traité 71,4 milliards de transactions en 2025 pour 1 828 milliards de dollars, avec 39 systèmes opérationnels fin juillet 2026. Pourtant, 55 % des utilisateurs interrogés règlent encore environ la moitié de leurs achats en espèces.",
@@ -4112,18 +4354,6 @@
      "source": "The Paypers",
      "texte": "Payments Canada a mis en service le Real-Time Rail, qui règle les paiements en continu 24h/24 sur la norme ISO 20022, avec des services antifraude centraux obligatoires dont la vérification du nom du bénéficiaire.",
      "url": "https://thepaypers.com/payments/news/payments-canada-launches-real-time-rail-for-247-instant-payments"
-    },
-    {
-     "date": "2026-11-05",
-     "source": "Payments Canada",
-     "texte": "Le budget fédéral 2026 confirme le lancement du Real-Time Rail le lundi 9 novembre : des virements disponibles immédiatement, 24 h/24 et 7 j/7, avec des données riches.",
-     "url": "https://www.payments.ca/canadas-real-time-rail-launch-confirmed-budget-2026"
-    },
-    {
-     "date": "2026-11-03",
-     "source": "Payment Expert",
-     "texte": "Paiements Canada et l'Eurosystème s'engagent à relier le futur Real-Time Rail canadien au système européen TIPS.",
-     "url": "https://paymentexpert.com/2026/11/03/payments-canada-rtr-eu-payments/"
     }
    ],
    "fonctionnement": "Une banque centrale ou un organisme public opère une infrastructure instantanée gratuite ou presque, avec un QR code standard. Banques et fintechs construisent leurs applications dessus.",
@@ -4196,6 +4426,12 @@
    "client": "Avec son accord, le client relie son compte bancaire à d'autres applications : agrégation de comptes, paiement direct depuis le compte, crédit plus rapide.",
    "exemples": [
     {
+     "date": "2026-12-02",
+     "source": "Techpoint Africa",
+     "texte": "Le réseau interbancaire kényan PesaLink ouvre son API aux fintechs, qui pourront envoyer et recevoir de l'argent depuis les comptes bancaires et SACCO sans passer par M-Pesa. Les virements sont gratuits sous 1 000 shillings et le réseau traite en moyenne 4 milliards de shillings par jour, en hausse de 41 %.",
+     "url": "https://techpoint.africa/insight/techpoint-digest-1489/"
+    },
+    {
      "date": "2026-11-17",
      "source": "The Paypers",
      "texte": "En Allemagne, les clients de Temu peuvent payer directement depuis leur appli bancaire par virement instantané, sans saisir de carte, grâce à TrueLayer.",
@@ -4212,12 +4448,6 @@
      "source": "The Paypers",
      "texte": "Segpay ajoute la Belgique, la Finlande, la France, l'Irlande, les Pays-Bas et l'Espagne à son « Pay by Bank », déjà proposé au Royaume-Uni et en Allemagne.",
      "url": "https://thepaypers.com/payments/news/segpay-expands-pay-by-bank-to-eight-european-markets"
-    },
-    {
-     "date": "2026-11-03",
-     "source": "The Paypers",
-     "texte": "Trendyol ajoute Revolut Pay, un paiement de compte à compte validé par biométrie.",
-     "url": "https://thepaypers.com/payments/news/trendyol-adds-revolut-pay-as-one-click-checkout-option"
     }
    ],
    "fonctionnement": "La banque expose des interfaces sécurisées (API) qui permettent à des tiers agréés de lire des informations de compte ou d'initier des paiements, uniquement avec le consentement du client.",
@@ -4351,28 +4581,28 @@
    "client": "Le client envoie de l'argent en quelques secondes, 24h/24, d'un compte bancaire vers un wallet mobile money ou une autre banque, avec un simple alias comme le numéro de téléphone.",
    "exemples": [
     {
+     "date": "2026-12-04",
+     "source": "Bénin Web TV",
+     "texte": "Selon la BCEAO, PI-SPI traite désormais environ 250 000 paiements interopérables par jour, pour plus de 13 milliards FCFA, et près de 60 % des opérations ne dépassent pas 8 000 FCFA. La liste au 1er décembre compte 43 API Business homologuées dans l'Union (14 en Côte d'Ivoire, 13 au Sénégal), mais Ecobank reste la seule banque béninoise.",
+     "url": "https://beninwebtv.bj/pi-spi-13-milliards-fcfa-paiements-instantanes-uemoa-decembre-2026/"
+    },
+    {
+     "date": "2026-12-04",
+     "source": "Togo First",
+     "texte": "Au Togo, la succursale de la Banque de Développement du Mali obtient l'homologation de son API Business PI-SPI, ce qui porte à deux le nombre de banques du pays capables de connecter les outils des entreprises au paiement instantané. Fin octobre, PI-SPI totalisait près de 15 milliards FCFA et 163 000 opérations au Togo.",
+     "url": "https://www.togofirst.com/fr/finance/0412-20863-togo-la-bdm-rejoint-ecobank-parmi-les-banques-dotees-d-une-api-homologuee-pour-pi-spi"
+    },
+    {
+     "date": "2026-11-30",
+     "source": "Socialnetlink",
+     "texte": "Lors de la rencontre annuelle de la Commission bancaire, le gouverneur de la BCEAO a demandé aux dirigeants des grandes institutions de microfinance d'ouvrir les services PI-SPI à leur clientèle d'ici le 30 juin 2027. Banques, émetteurs de monnaie électronique et établissements de paiement devaient l'avoir fait au 30 septembre 2026.",
+     "url": "https://www.socialnetlink.org/2026/12/04/bceao-microfinance-pi-spi-juin-2027/"
+    },
+    {
      "date": "2026-11-20",
      "source": "Le Jecos",
      "texte": "Au 9e Salon monétique régional du GIM-UEMOA, la BCEAO a annoncé le renforcement de l'authentification forte, la sécurisation des API et du canal USSD, ainsi qu'un assouplissement ciblé de certains plafonds de monnaie électronique. L'Union compte 294 millions de comptes de monnaie électronique, dont 90 millions actifs, et un taux d'inclusion financière de 76,1 % en 2025.",
      "url": "https://www.lejecos.com/9E-SALON-MONETIQUE-REGIONAL-L-UEMOA-mise-sur-l-interoperabilite-l-innovation-et-la-cybersecurite-pour-batir-des_a31883.html"
-    },
-    {
-     "date": "2026-11-20",
-     "source": "Financial Afrik",
-     "texte": "Présenté par la BCEAO au lancement du rapport SIIPS 2026, PI-SPI compte un an après son ouverture 175 institutions connectées, plus de 4 millions de transactions pour plus de 300 milliards de FCFA, et 86 % des institutions financières (hors microfinance) raccordées. Un pilote lancé en octobre doit permettre aux banques volontaires d'accéder au système panafricain PAPSS.",
-     "url": "https://www.financialafrik.com/2026/11/20/siips-2026-le-pi-spi-depasse-les-4-millions-de-transactions-en-un-an-dans-luemoa/"
-    },
-    {
-     "date": "2026-11-14",
-     "source": "Bénin Web TV",
-     "texte": "Depuis le 13 novembre, les clients de l'opérateur malien SAMA Money reçoivent sans frais les virements instantanés envoyés par n'importe quel établissement connecté à PI-SPI.",
-     "url": "https://beninwebtv.bj/mali-sama-money-ouvre-la-reception-gratuite-des-virements-pi-spi-dans-luemoa/"
-    },
-    {
-     "date": "2026-11-13",
-     "source": "Togo First",
-     "texte": "Au Togo aussi, Ecobank est le seul établissement dont l'API Business est homologuée par la BCEAO : les entreprises peuvent y connecter comptabilité, caisse ou gestion pour payer, régler en masse et suivre en temps réel.",
-     "url": "https://www.togofirst.com/fr/finance/1311-20636-togo-seul-ecobank-permet-pour-l-instant-aux-entreprises-de-connecter-leurs-outils-de-paiement-a-pi-spi"
     }
    ],
    "fonctionnement": "La BCEAO exploite une plateforme centrale qui relie banques, émetteurs de monnaie électronique et établissements de paiement. Les fonds sont transférés et réglés en temps réel, et un QR code commun permet aussi de payer chez les marchands.",
@@ -4380,7 +4610,7 @@
    "opportunite": "Construire de nouveaux services au-dessus de PI-SPI : virement instantané dans l'application, paiement marchand par QR, demande de paiement entre particuliers. C'est aussi une réponse directe à la concurrence du mobile money.",
    "ordre": 2,
    "prioritaire": true,
-   "situation": "PI-SPI est obligatoire pour les transferts interopérables depuis le 2 novembre 2026. Un an après son ouverture, il compte 175 institutions connectées, plus de 4 millions de transactions (plus de 300 milliards de FCFA) et un pilote d'accès à PAPSS pour les paiements transfrontaliers africains. Au Salon monétique de Dakar (19-20 novembre), la BCEAO a annoncé un durcissement de l'authentification forte et de la sécurité des API et de l'USSD ; côté entreprises, une seule API Business est homologuée au Bénin (Ecobank).",
+   "situation": "PI-SPI est obligatoire pour les transferts interopérables depuis le 2 novembre 2026 et traite désormais environ 250 000 paiements par jour, pour plus de 13 milliards FCFA (données BCEAO au 2 décembre). Côté entreprises, 43 API Business sont homologuées dans l'Union, mais Ecobank reste la seule banque béninoise ; au Togo, la BDM vient de rejoindre Ecobank. La BCEAO demande aux grandes microfinances d'ouvrir le service à leurs clients avant le 30 juin 2027, et un pilote d'accès à PAPSS est en cours.",
    "statut": "ici",
    "termes": [
     "Alias",
@@ -4394,6 +4624,12 @@
    "id": "prepayee-ciblee",
    "client": "Le client dispose d'une carte adaptée à un usage précis (voyage, études, salaires, partenaire commercial), sans compte bancaire classique.",
    "exemples": [
+    {
+     "date": "2026-12-03",
+     "source": "The Paypers",
+     "texte": "PicPay propose une carte de crédit aux adolescents dont la limite, jusqu'à 5 000 réais, dépend de ce qu'ils ont épargné dans leur tirelire numérique ; l'argent réservé continue de rapporter des intérêts. Les parents suivent les dépenses depuis l'espace famille.",
+     "url": "https://thepaypers.com/payments/news/picpay-launches-credit-card-for-teenagers-with-savings-backed-limits"
+    },
     {
      "date": "2026-11-04",
      "source": "The Paypers",
@@ -4411,12 +4647,6 @@
      "source": "Payments Dive",
      "texte": "Aux États-Unis, l'USDA propose d'imposer la puce et le sans contact sur toutes les cartes prépayées d'aide alimentaire (EBT).",
      "url": "https://www.paymentsdive.com/news/nga-snap-usda-proposed-rule-ebt-chip-cards/872881/"
-    },
-    {
-     "date": "2026-10-15",
-     "source": "Koaci",
-     "texte": "En Côte d'Ivoire, 150 000 producteurs de cacao ont déjà fait plus de 200 000 opérations par carte grâce à Push CI et trois banques.",
-     "url": "https://www.koaci.com/article/2026/10/15/cote-divoire/economie/cote-divoire-des-acteurs-financiers-sunissent-pour-accelerer-la-digitalisation-des-paiements-dans-le-secteur-agricole-bruno-kone-salue-linitiative_201665.html"
     }
    ],
    "fonctionnement": "La carte est chargée à l'avance et ne permet pas de découvert. La banque l'émet souvent avec un partenaire (agence de voyage, école, employeur) qui la distribue à ses propres clients sous une double marque.",
@@ -4522,6 +4752,12 @@
    "client": "Des transferts internationaux plus rapides et moins chers, sans changer d'application : le client garde son wallet ou sa carte habituels.",
    "exemples": [
     {
+     "date": "2026-11-30",
+     "source": "Techpoint Africa",
+     "texte": "Un règlement signé le 30 novembre par le ministre nigérian des Finances exonère les paiements en stablecoins de retenue à la source à partir du 1er janvier 2027. Reste à préciser si tous les stablecoins sont concernés ou seulement ceux adossés au naira, comme le cNGN.",
+     "url": "https://techpoint.africa/insight/techpoint-digest-1488/"
+    },
+    {
      "date": "2026-11-28",
      "source": "Manila Times (PR Newswire)",
      "texte": "Binance Pay, DK Bank et Tether signent un protocole pour étendre le paiement en USDT aux commerçants du Bhoutan.",
@@ -4538,12 +4774,6 @@
      "source": "The Paypers",
      "texte": "Issue de Zama, Raycash ouvre en bêta privée une appli de paiement en USDC où soldes et montants restent chiffrés sur la blockchain publique.",
      "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/zama-spin-off-raycash-rolls-out-confidential-stablecoin-payments"
-    },
-    {
-     "date": "2026-11-13",
-     "source": "The Paypers",
-     "texte": "BVNK convertit des stablecoins en virements vers des comptes bancaires locaux grâce à une intégration avec Mastercard Move, dans 11 devises au lancement.",
-     "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/bvnk-launches-stablecoin-to-bank-payouts-via-mastercard-move"
     }
    ],
    "fonctionnement": "Un stablecoin est une cryptomonnaie adossée à une devise (souvent le dollar). Les réseaux s'en servent en arrière-plan pour régler les transactions entre pays en quelques minutes, au lieu de passer par plusieurs banques correspondantes.",
@@ -4564,28 +4794,28 @@
    "client": "Le client paie en approchant son téléphone ou sa montre du terminal, sans sortir sa carte, et achète en ligne sans saisir son numéro de carte.",
    "exemples": [
     {
+     "date": "2026-12-04",
+     "source": "Payments Dive",
+     "texte": "American Express indique que 77 % de ses transactions dans les transports en 2025 ont été réglées en sans contact, et que ces voyageurs dépensent 9 à 11 % de plus chez les commerçants locaux. Le paiement par carte ou téléphone est accepté dans plus de 800 réseaux de transport.",
+     "url": "https://www.paymentsdive.com/news/amex-touts-transit-payments/876430/"
+    },
+    {
+     "date": "2026-12-03",
+     "source": "Seoul Economic Daily",
+     "texte": "Toss Bank permet désormais d'ajouter ses cartes de débit à Apple Pay, pour payer sans contact en Corée et à l'étranger, ainsi qu'en ligne. C'est le troisième acteur coréen à le faire, deux semaines après KakaoBank.",
+     "url": "https://en.sedaily.com/finance/2026/12/03/toss-bank-launches-apple-pay-for-debit-cards"
+    },
+    {
+     "date": "2026-12-02",
+     "source": "TechAfrica News",
+     "texte": "UnionPay International s'associe au Centre Monétique Interbancaire marocain pour accepter le paiement sans contact sur plus de 80 000 terminaux de paiement. Les porteurs UnionPay peuvent payer en approchant leur carte ou avec UnionPay Mobile Pay dans les hôtels, restaurants, commerces et boutiques hors taxes.",
+     "url": "https://techafricanews.com/2026/12/02/unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco/"
+    },
+    {
      "date": "2026-12-01",
      "source": "The Thaiger",
      "texte": "À Bangkok, l'Airport Rail Link accepte Google Wallet et Samsung Wallet aux portiques sans contact depuis le 1er décembre.",
      "url": "https://thethaiger.com/news/bangkok/airport-rail-link-adds-tap-to-pay-by-phone-from-december-1"
-    },
-    {
-     "date": "2026-11-26",
-     "source": "The Paypers",
-     "texte": "La Banque centrale d'Égypte ouvre la tokenisation des cartes sur Android : paiement en magasin et en ligne avec la biométrie, après Apple Pay lancé fin 2024.",
-     "url": "https://thepaypers.com/payments/news/central-bank-of-egypt-launches-card-tokenisation-on-android-devices"
-    },
-    {
-     "date": "2026-11-24",
-     "source": "TechAfrica News",
-     "texte": "Visa ouvre en Égypte le paiement sans contact tokenisé depuis les applis de NBE, Banque Misr et QNB sur Android, après un pilote.",
-     "url": "https://techafricanews.com/2026/11/24/visa-expands-tokenized-contactless-payments-bank-apps-egypt/"
-    },
-    {
-     "date": "2026-11-19",
-     "source": "PR Newswire",
-     "texte": "UnionPay International et Transsion ajoutent les cartes UnionPay au T Wallet des téléphones TECNO, Infinix et itel, avec un premier lancement au Pakistan avec Allied Bank en novembre 2026 pour payer en NFC sur les terminaux. Le QR et le paiement in-app suivront, ainsi que d'autres pays.",
-     "url": "https://prnewswire.com/ae/news-releases/unionpay-international-and-transsion-announce-global-partnership-to-bring-unionpay-payments-to-t-wallet-debuting-in-pakistan-302945579.html"
     }
    ],
    "fonctionnement": "Le numéro de carte est remplacé par un « token », un numéro de substitution lié à un appareil ou à un commerçant. Chaque paiement génère un cryptogramme unique : un token volé ne sert à rien ailleurs. Les wallets comme Apple Pay ou Google Pay reposent sur ce mécanisme.",
@@ -4609,6 +4839,12 @@
    "client": "Le client envoie ou reçoit de l'argent d'un autre pays plus vite et moins cher, parfois sans passer par le dollar, directement vers un compte ou un wallet.",
    "exemples": [
     {
+     "date": "2026-11-30",
+     "source": "tech.africa",
+     "texte": "UnionPay International a signé avec ChamsSwitch pour que les banques et prestataires utilisant son infrastructure proposent l'acceptation UnionPay aux marchands en ligne, notamment dans le voyage, l'hôtellerie et l'export. L'objectif est d'accompagner la hausse des échanges entre le Nigeria et la Chine.",
+     "url": "https://tech.africa/unionpay-nigeria-chamsswitch-djibouti-cards/"
+    },
+    {
      "date": "2026-11-26",
      "source": "TechAfrica News",
      "texte": "Au Botswana, Mukuru et PayPal permettent de virer son solde PayPal directement vers son wallet Mukuru.",
@@ -4625,12 +4861,6 @@
      "source": "Manila Times",
      "texte": "UnionPay et Bank of China relient facture électronique et carte commerciale UnionPay pour payer les exportateurs chinois en yuans.",
      "url": "https://manilatimes.net/2026/11/19/tmt-newswire/media-outreach-newswire/unionpay-international-debuts-digital-trade-solution-at-ciie-2026-streamlining-cross-border-b2b-settlement-for-global-e-commerce/2473740"
-    },
-    {
-     "date": "2026-11-13",
-     "source": "The Paypers",
-     "texte": "L'essai Project Meridian FX a relié trois systèmes de règlement simulés pour que les deux jambes d'une opération de change soient réglées en même temps, ce qui supprime le risque de règlement.",
-     "url": "https://thepaypers.com/payments/news/boe-mas-and-bank-of-thailand-complete-synchronised-fx-trial"
     }
    ],
    "fonctionnement": "Les banques se branchent sur de nouveaux réseaux (CIPS chinois, PAPSS africain, rails de Visa/Mastercard ou stablecoins) qui convertissent directement une monnaie locale vers une autre et règlent l'opération en quelques secondes ou heures.",
@@ -4650,30 +4880,6 @@
   }
  ],
  "echeances": [
-  {
-   "id": "2026-11-25-abcc-cotonou",
-   "date": "2026-11-25",
-   "detail": "Conférence Africa Blockchain & Crypto (Alliance Fintech UEMOA) au Sofitel Cotonou : cadre des crypto-actifs, paiements transfrontaliers et tokenisation.",
-   "source": "Socialnetlink",
-   "titre": "ABCC 2026 à Cotonou",
-   "url": "https://www.socialnetlink.org/2026/11/02/abcc-2026-cinq-chantiers-crypto-actifs-uemoa/"
-  },
-  {
-   "id": "2026-11-26-cowry-papss-addis",
-   "date": "2026-11-26",
-   "detail": "26 et 27 novembre 2026 : conférence africaine des paiements organisée par PAPSS sur les paiements souverains et l'interconnexion continentale.",
-   "source": "TechAfrica News",
-   "titre": "Conférence COWRY 2026 de PAPSS à Addis-Abeba",
-   "url": "https://techafricanews.com/2026/10/16/ethiopia-joins-papss-ahead-of-africas-payments-conference-in-addis-ababa/"
-  },
-  {
-   "id": "2026-11-26-next-fintech-forum-cotonou",
-   "date": "2026-11-26",
-   "detail": "26 et 27 novembre 2026 au Sofitel Cotonou, organisé par l'Alliance des Fintech de l'UEMOA avec la BCEAO : interopérabilité des paiements, API ouvertes, IA en finance.",
-   "source": "The Rio Times",
-   "titre": "Next Fintech Forum 2026 à Cotonou",
-   "url": "https://www.riotimesonline.com/next-fintech-forum-2026-cotonou-benin-2026"
-  },
   {
    "id": "2026-11-28-target-ecb-releases",
    "date": "2026-11-28",
@@ -4747,6 +4953,14 @@
    "url": "https://www.payments.ca/canadas-real-time-rail-launch-confirmed-budget-2026"
   },
   {
+   "id": "2027-01-01-nigeria-stablecoin-exoneration",
+   "date": "2027-01-01",
+   "detail": "Entrée en vigueur du règlement signé le 30 novembre 2026 par le ministre des Finances.",
+   "source": "Techpoint Africa",
+   "titre": "Nigeria : paiements en stablecoins exonérés de retenue à la source",
+   "url": "https://techpoint.africa/insight/techpoint-digest-1488/"
+  },
+  {
    "id": "2027-01-01-sarb-qr-pilote",
    "date": "2027-01-01",
    "detail": "Pilote attendu au premier trimestre 2027 (date précise non annoncée).",
@@ -4761,6 +4975,14 @@
    "source": "Wisevoter",
    "titre": "Lancement prévu de la carte NBX Visa Flex (fiat ou stablecoins)",
    "url": "https://wisevoter.com/world/2026/11/27/visa-nbx-stablecoin-linked-payment-card"
+  },
+  {
+   "id": "2027-01-03-fednow-intermediaires",
+   "date": "2027-01-03",
+   "detail": "Date estimée : 30 jours après la publication au Federal Register du 4 décembre 2026.",
+   "source": "Réserve fédérale",
+   "titre": "FedNow : la règle sur les intermédiaires et le transfrontalier entre en vigueur",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
   },
   {
    "id": "2027-01-18-genius-act-vigueur",
@@ -4805,10 +5027,10 @@
   {
    "id": "2027-06-30-pispi-microfinance",
    "date": "2027-06-30",
-   "detail": "Date limite pour les institutions de microfinance de l'UEMOA.",
-   "source": "Agence Ecofin",
+   "detail": "Date limite fixée par le gouverneur de la BCEAO le 30 novembre 2026 pour que les grandes institutions de microfinance ouvrent PI-SPI à leurs clients.",
+   "source": "Socialnetlink",
    "titre": "Raccordement des microfinances à PI-SPI",
-   "url": "https://www.ecofinagency.com/news-finances/2506-56829-bceao-extends-pi-spi-instant-payment-platform-connection-deadline-to-september-30"
+   "url": "https://www.socialnetlink.org/2026/12/04/bceao-microfinance-pi-spi-juin-2027/"
   },
   {
    "id": "2027-07-01-bce-pilote-euro-numerique",
