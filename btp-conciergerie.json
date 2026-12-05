@@ -1,8 +1,71 @@
 {
- "derniereMaj": "2026-12-02T04:54:00Z",
+ "derniereMaj": "2026-12-05T04:51:56Z",
  "btp": {
-  "synthese": "Le budget 2027 domine : près de 594 milliards FCFA pour le cadre de vie et les transports et 44,83 milliards pour les stades, tandis que Cotonou a accueilli un forum d'affaires avec la France ; ailleurs, les centres de données deviennent un nouveau moteur des chantiers.",
+  "synthese": "Au Bénin, l'énergie et la voirie dominent : centrale algérienne de 40 MW à Maria-Gléta, nouveaux bitumages à Abomey et forte demande de financements verts ; ailleurs, l'énergie tire aussi les grands programmes d'infrastructures.",
   "actus": [
+   {
+    "date": "2026-12-04",
+    "zone": "Bénin",
+    "titre": "Maria-Gléta : l'Algérie va construire une centrale électrique de 40 MW",
+    "resume": "Le 4 décembre à Cotonou, la société algérienne Sonelgaz International et la SBPE (Société béninoise de production d'électricité) ont signé un accord pour une centrale de 40 mégawatts à Maria-Gléta, annoncée en service avant fin mars 2027. Une usine d'assemblage de matériel électrique et un projet de 100 MW sont aussi évoqués.",
+    "retenir": "Chantier énergétique rapide en vue près de Cotonou : génie civil, raccordements et sous-traitance locale à surveiller.",
+    "source": "La Nouvelle Tribune",
+    "url": "https://lanouvelletribune.info/2026/12/benin-lalgerie-va-construire-une-centrale-de-40-mw-et-une-usine-dequipements-electriques/"
+   },
+   {
+    "date": "2026-12-04",
+    "zone": "Afrique",
+    "titre": "Togo : dix missions de contrôle des travaux de pistes rurales en 2027",
+    "resume": "Le ministère togolais chargé des pistes rurales recrute des bureaux pour surveiller les travaux dans les cinq régions, sur 12 à 14 mois ; les offres sont attendues jusqu'au 16 décembre 2026. Le budget 2027-2029 prévoit 596,05 km d'interventions.",
+    "retenir": "Une opportunité pour les bureaux d'études et de contrôle de la sous-région, avec une date limite très proche.",
+    "source": "Togo First",
+    "url": "https://www.togofirst.com/fr/btp/0412-20858-pistes-rurales-le-togo-prepare-dix-missions-de-surveillance-des-travaux-en-2027"
+   },
+   {
+    "date": "2026-12-04",
+    "zone": "Monde",
+    "titre": "Canada : 3 milliards de dollars canadiens pour le viaduc de l'Ontario Line à Toronto",
+    "resume": "Metrolinx a confié à un groupement mené par Acciona, avec Amico et WSP, 3 km de voie surélevée et cinq stations. Le coût total de cette ligne de 15,6 km est désormais estimé à 37,7 milliards de dollars canadiens, contre 11 milliards au départ.",
+    "retenir": "Un rappel concret du risque de dérive des coûts sur les grands projets : bien chiffrer et contractualiser les révisions de prix.",
+    "source": "Construction Briefing",
+    "url": "https://www.constructionbriefing.com/news/three-firms-win-can3bn-ontario-line-elevated-guideway-project/8138366.article"
+   },
+   {
+    "date": "2026-12-03",
+    "zone": "Bénin",
+    "titre": "Abomey : nouveaux travaux de bitumage et de pavage pour douze mois",
+    "resume": "Le site a été remis le 2 décembre à l'entreprise Adeoti SA pour bitumer les axes Adja-Gare–Sogon et Adja-Gare–voie asphaltée Adandokpodji et paver une bretelle, sous la conduite de la SIRAT (Société des infrastructures routières et de l'aménagement du territoire) ; le contrôle est confié à Beci BTP SA.",
+    "retenir": "Le programme de voirie urbaine continue dans les villes secondaires : des marchés de sous-traitance (matériaux, transport, pavés) s'ouvrent localement.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/infrastructures-et-amenagement-urbain-lancement-dune-nouvelle-phase-de-bitumage-et-de-pavage-de-voies-a-abomey/"
+   },
+   {
+    "date": "2026-12-03",
+    "zone": "Monde",
+    "titre": "Allemagne : des robots à quatre pattes sur de vrais chantiers dès 2027",
+    "resume": "La société All3 va déployer ses robots Mantis, capables de porter jusqu'à 100 kg avec un bras de 4 m, d'abord sur un chantier de logements à Coblence. Elle annonce jusqu'à 30 % d'économies et des délais divisés par deux.",
+    "retenir": "La robotisation de chantier progresse : à suivre comme tendance, même si elle reste loin des réalités béninoises pour l'instant.",
+    "source": "Construction Briefing",
+    "url": "https://www.constructionbriefing.com/news/four-legged-construction-robots-set-for-live-site-debut/8138235.article"
+   },
+   {
+    "date": "2026-12-02",
+    "zone": "Bénin",
+    "titre": "Benin Green Investment Week : plus de 14 milliards de dollars à trouver pour le climat",
+    "resume": "La première édition s'est tenue à Cotonou du 1er au 3 décembre, avec le Luxembourg et le GGGI (Institut mondial de la croissance verte). Le ministre Georges Alé a indiqué que le plan climat du pays pour 2026-2035 demande plus de 14 milliards de dollars, dont 9 milliards dépendent de ressources supplémentaires.",
+    "retenir": "Obligations vertes, partenariats public-privé et marché carbone vont financer des chantiers « verts » : un créneau à préparer pour les entreprises de construction.",
+    "source": "Le Matinal",
+    "url": "https://lematinal.bj/benin-green-investment-week-2026-des-investissements-prives-attendus-pour-accelerer-la-transition-ecologique/"
+   },
+   {
+    "date": "2026-12-02",
+    "zone": "Monde",
+    "titre": "Royaume-Uni : 791 milliards de livres de projets d'infrastructures sur dix ans",
+    "resume": "Le gouvernement britannique a publié une liste de 1 234 projets et programmes, dont 48 % dans l'énergie et 14 % dans les transports ; 407 projets cherchent 51 milliards de livres d'investissement privé.",
+    "retenir": "L'énergie devient le premier moteur de la construction dans les pays riches, une tendance qui se retrouve aussi en Afrique.",
+    "source": "Construction Briefing",
+    "url": "https://www.constructionbriefing.com/news/uk-sets-out-791bn-infrastructure-pipeline/8138074.article"
+   },
    {
     "date": "2026-12-02",
     "zone": "Bénin",
@@ -11,6 +74,15 @@
     "retenir": "Le ministère qui porte routes, assainissement et aménagement urbain gardera un gros volume de chantiers en 2027 : un signal de commandes durables pour les entreprises du secteur.",
     "source": "Banouto",
     "url": "https://www.banouto.bj/economie/article/20261202-loi-des-finances-2027-au-benin-georges-ale-defend-un-budget-de-595-milliards-devant-les-deputes-ce-qu-il-faut-retenir"
+   },
+   {
+    "date": "2026-12-01",
+    "zone": "Afrique",
+    "titre": "Côte d'Ivoire : SETAO, filiale de Bouygues, réduit ses pertes de 27 %",
+    "resume": "Sur les neuf premiers mois de 2026, l'entreprise de BTP cotée à la BRVM (Bourse régionale de l'Afrique de l'Ouest) affiche une perte nette de 346,39 millions FCFA, en baisse de 27 % grâce à une reprise d'activité.",
+    "retenir": "Signe que l'activité des grands constructeurs repart en Afrique de l'Ouest, même si la rentabilité reste fragile.",
+    "source": "Financial Afrik",
+    "url": "https://www.financialafrik.com/2026/12/01/btp-setao-reduit-ses-pertes-de-27-a-fin-septembre-2026/"
    },
    {
     "date": "2026-12-01",
@@ -470,82 +542,121 @@
     "retenir": "Le vote est prévu le 8 décembre : c'est ce budget qui fixera le volume des chantiers publics lancés en 2027.",
     "source": "La Nation",
     "url": "https://lanation.bj/actualites/projet-de-loi-de-finances-gestion-2027-le-gouvernement-presente-les-grands-axes-aux-deputes"
-   },
-   {
-    "date": "2026-11-17",
-    "zone": "Bénin",
-    "titre": "GDIZ : une usine textile en discussion avec le FC Barcelone",
-    "resume": "L'entreprise Panafritex, installée dans la zone industrielle de Glo-Djigbé (GDIZ), serait en discussion pour fabriquer des maillots du FC Barcelone ; le contrat n'est pas encore signé et un démarrage est envisagé dans environ un an.",
-    "retenir": "La GDIZ continue d'attirer des industriels : de nouveaux bâtiments et équipements d'usine restent à prévoir sur le site.",
-    "source": "La Nouvelle Tribune",
-    "url": "https://lanouvelletribune.info/2026/11/benin-la-gdiz-pourrait-bientot-produire-les-maillots-du-fc-barcelone/"
-   },
-   {
-    "date": "2026-11-17",
-    "zone": "Afrique",
-    "titre": "Cameroun : une centrale à gaz de 300 mégawatts au port de Douala",
-    "resume": "Le port de Douala et un groupement chinois mené par Genertec CMC ont signé le 16 novembre un accord pour une centrale à gaz de 300 MW, estimée à 628 milliards FCFA, construite en deux phases avec un gazoduc d'environ 200 km depuis Kribi.",
-    "retenir": "Les ports africains deviennent aussi des pôles énergétiques : un modèle à suivre pour le port de Cotonou et la GDIZ.",
-    "source": "Ecofin Agency",
-    "url": "https://www.ecofinagency.com/news-infrastructures/1711-60863-cameroon-douala-port-plans-300-megawatt-gas-plant-in-two-phases"
-   },
-   {
-    "date": "2026-11-16",
-    "zone": "Afrique",
-    "titre": "Ghana : 94 millions de dollars pour un chantier de réparation navale à Takoradi",
-    "resume": "Afreximbank (la banque africaine d'import-export) mène un prêt de 94 millions de dollars pour le projet Shiprite, un bassin flottant de réparation de navires au port de Takoradi, d'un coût total d'environ 137 millions de dollars.",
-    "retenir": "Le chantier doit durer 18 mois et créer jusqu'à 430 emplois directs : les services portuaires spécialisés attirent désormais des financements africains.",
-    "source": "Ecofin Agency",
-    "url": "https://www.ecofinagency.com/news-infrastructures/1611-60830-afreximbank-backs-94-million-plan-to-keep-ship-repairs-in-ghana"
-   },
-   {
-    "date": "2026-11-16",
-    "zone": "Afrique",
-    "titre": "Tanzanie : un prêt turc de 280 millions de dollars pour finir le chemin de fer",
-    "resume": "La Tanzanie finalise avec l'Exim Bank de Turquie un prêt de 280 millions de dollars pour achever deux tronçons de sa ligne ferroviaire moderne (SGR, à écartement standard), soit 533 km au total.",
-    "retenir": "Sur 1,6 milliard de dollars nécessaires, 1,32 milliard est déjà trouvé : les grands chantiers ferroviaires se bouclent par plusieurs prêteurs.",
-    "source": "Ecofin Agency",
-    "url": "https://www.ecofinagency.com/news-infrastructures/1611-60841-tanzania-seeks-280-million-turkish-loan-to-complete-key-railway-sections"
-   },
-   {
-    "date": "2026-11-16",
-    "zone": "Monde",
-    "titre": "Le géant espagnol ACS vise 84 à 86 milliards d'euros de ventes en 2030",
-    "resume": "Le groupe de construction ACS (maison mère de Hochtief et Turner) a annoncé viser 84 à 86 milliards d'euros de chiffre d'affaires en 2030, porté par un « super-cycle » des infrastructures ; son carnet de commandes atteint 111 milliards d'euros.",
-    "retenir": "Les géants du BTP misent sur les centres de données, l'énergie et les transports : des secteurs qui tirent aussi la demande mondiale de matériaux.",
-    "source": "Construction Briefing",
-    "url": "https://www.constructionbriefing.com/news/acs-targets-84-86bn-revenue-by-2030-amid-infra-supercycle/8136732.article"
-   },
-   {
-    "date": "2026-11-15",
-    "zone": "Bénin",
-    "titre": "Taxe foncière : les maires s'opposent à des taux fixés au niveau national",
-    "resume": "Le projet de budget 2027 retirerait aux conseils communaux le choix du taux de la taxe foncière unique (aujourd'hui de 3 à 7 % pour le non bâti et de 4 à 8 % pour le bâti) au profit de taux nationaux de 4 % et 6 %. L'Association nationale des communes (ANCB) demande de garder le vote communal ou une compensation complète.",
-    "retenir": "Pour les propriétaires de terrains et d'immeubles, le coût de la taxe pourrait changer selon la commune : à suivre lors du vote du budget 2027.",
-    "source": "Bénin Web TV",
-    "url": "https://beninwebtv.bj/benin-les-maires-vent-debout-contre-la-reforme-sur-les-taxes-foncieres/"
-   },
-   {
-    "date": "2026-11-15",
-    "zone": "Afrique",
-    "titre": "Nigeria : l'aéroport de Port Harcourt concédé pour 30 ans",
-    "resume": "Le ministre nigérian de l'Aviation a signé le 12 novembre une concession de 30 ans de l'aéroport de Port Harcourt, après celle d'Enugu en juin ; les recettes des grands aéroports doivent aider les plus petits.",
-    "retenir": "Le Nigeria confie ses aéroports au privé : un modèle de partenariat public-privé à suivre pour les grands équipements de la région.",
-    "source": "Agence Ecofin",
-    "url": "https://www.ecofinagency.com/news-infrastructures/1511-60825-nigeria-extends-airport-concession-drive-with-30-year-port-harcourt-agreement"
-   },
-   {
-    "date": "2026-11-15",
-    "zone": "Afrique",
-    "titre": "Sénégal : l'aéroport Blaise Diagne modernise six systèmes",
-    "resume": "L'aéroport de Dakar prévoit six nouveaux systèmes numériques avec le turc TAV Technologies (gestion des vols, affichage, coordination) ; son extension vise une capacité de plus de 5 millions de passagers par an d'ici 2035.",
-    "retenir": "Les aéroports de la région investissent pour devenir des plateformes régionales : la concurrence pour attirer vols et voyageurs s'intensifie.",
-    "source": "Agence Ecofin",
-    "url": "https://www.ecofinagency.com/news-infrastructures/1511-60823-senegal-s-blaise-diagne-airport-plans-six-system-upgrade-to-strengthen-regional-hub-role"
    }
   ]
  },
  "presse": [
+  {
+   "date": "2026-12-05",
+   "synthese": "Les suites du Conseil des ministres du 2 décembre dominent : recrutement des aspirants enseignants, fin des papiers demandés deux fois, nouveaux responsables territoriaux et Lionel Zinsou conseiller du président ; côté vie pratique, l'inflation remonte à 2,5 % et onze médicaments sont suspendus.",
+   "articles": [
+    {
+     "date": "2026-12-02",
+     "journal": "Banouto",
+     "titre": "Conseil des ministres du 2 décembre : AME, foncier, tourisme et OCDE",
+     "resume": "Dernier Conseil de l'année présidé par Romuald Wadagni : recrutement des aspirants enseignants, création d'un centre des œuvres universitaires, règle de collecte unique des données, loi sur l'investissement touristique et 16 250 dossiers de titres fonciers en attente.",
+     "url": "https://www.banouto.bj/politique/article/20261202-conseil-des-ministres-au-benin-les-grandes-decisions-du-mercredi-2-decembre-2026"
+    },
+    {
+     "date": "2026-12-02",
+     "journal": "Banouto",
+     "titre": "Les six délégués des pôles de développement territorial nommés",
+     "resume": "Six délégués généraux, dont trois femmes, dirigeront les pôles Nord-Ouest, Nord-Est, Centre, Sud-Est, Sud-Ouest et Grand-Nokoué, qui regroupent les 77 communes.",
+     "url": "https://www.banouto.bj/politique/article/20261202-poles-de-developpement-territorial-au-benin-les-06-delegues-nommes-liste"
+    },
+    {
+     "date": "2026-12-02",
+     "journal": "Koaci",
+     "titre": "Lionel Zinsou devient conseiller du président",
+     "resume": "L'ancien Premier ministre est nommé conseiller chargé de la stratégie internationale ; ses missions n'ont pas été détaillées.",
+     "url": "https://www.koaci.com/article/2026/12/02/benin/politique/benin-lancien-pm-lionel-zinsou-nomme-conseiller-du-president_203283.html"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "La Nouvelle Tribune",
+     "titre": "Aspirants enseignants : le recrutement sur titre est acté",
+     "resume": "Le décret est adopté : 32 367 des 34 241 AME (aspirants au métier d'enseignant) sont éligibles, avec une hausse de salaire de plus de 51 % au primaire et 47 % au secondaire ; plus aucune nouvelle sélection d'AME à partir du 1er janvier 2027.",
+     "url": "https://lanouvelletribune.info/2026/12/education-au-benin-le-recrutement-sur-titre-des-ame-desormais-acte/"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "La Nouvelle Tribune",
+     "titre": "Mines : Philibert Adankon prend la tête de la SoBeMines",
+     "resume": "Nommé le 2 décembre, il dirigera la Société béninoise des mines, créée en octobre, tout en gardant ses fonctions à la CDC Bénin (Caisse des dépôts).",
+     "url": "https://lanouvelletribune.info/2026/12/sobemines-philibert-adankon-lhomme-charge-de-concretiser-lambition-miniere-du-benin/"
+    },
+    {
+     "date": "2026-12-03",
+     "journal": "SRTB",
+     "titre": "« Dites-le-nous une fois » : l'administration ne redemandera plus vos papiers",
+     "resume": "Un décret pose le principe de la collecte unique : un document déjà fourni à une administration ne pourra plus être exigé par une autre ; les services ont de 12 à 36 mois pour s'adapter.",
+     "url": "https://srtb.bj/administration-publique-le-benin-instaure-le-principe-de-la-collecte-unique-des-donnees/"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "Bénin Web TV",
+     "titre": "Onze médicaments du laboratoire Acton Pharma suspendus",
+     "resume": "L'ABMed (Agence béninoise du médicament) a suspendu à titre conservatoire la vente de onze produits de ce laboratoire indien, dont des antibiotiques comme la ceftriaxone et un antipaludique.",
+     "url": "https://beninwebtv.bj/benin-suspension-medicaments-acton-pharma-abmed/"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "Bénin Web TV",
+     "titre": "Inflation : 2,5 % en octobre, l'essence plus chère",
+     "resume": "Selon la BCEAO, les prix ont augmenté de 2,5 % sur un an en octobre (1,9 % en septembre) ; le litre de super est passé de 725 à 750 FCFA et le gasoil de 750 à 765 FCFA.",
+     "url": "https://beninwebtv.bj/benin-inflation-octobre-2026-bceao/"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "Bénin Web TV",
+     "titre": "Bénin-Taxi : les anciens bénéficiaires appelés à l'AJE",
+     "resume": "Les artisans ayant acheté à crédit des Renault Duster du projet Bénin-Taxi, clos en mai 2026, ou leurs ayants droit, doivent retirer un document à l'Agence judiciaire de l'État à Cotonou.",
+     "url": "https://beninwebtv.bj/benin-taxi-artisans-retrait-document-aje/"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "Banouto",
+     "titre": "Budget 2027 : le CES demande 5,295 milliards FCFA",
+     "resume": "Le Conseil économique et social réclame 40,69 % de plus qu'en 2026, notamment parce qu'il reprend les missions de l'ancien Médiateur de la République.",
+     "url": "https://www.banouto.bj/economie/article/20261204-budget-2027-au-benin-le-ces-sollicite-5-295-milliards-fcfa-pour-renforcer-ses-missions-et-se-rapprocher-des-populations"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "Matin Libre",
+     "titre": "Journées scientifiques de l'économie : innovation et croissance pour tous",
+     "resume": "La 7e édition des JSEB s'est ouverte le 3 décembre à Cotonou pour deux jours, avec notamment l'économiste Philippe Aghion parmi les intervenants annoncés.",
+     "url": "https://matinlibre.com/2026/12/04/jseb-2026-chercheurs-et-decideurs-appeles-a-transformer-la-croissance-en-prosperite-pour-tous/"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "Matin Libre",
+     "titre": "Téléphone et internet : l'ARCEP écoute les associations de consommateurs",
+     "resume": "Le régulateur des télécoms a reçu huit associations le 2 décembre pour parler tarifs, qualité du réseau, couverture et traitement des plaintes ; d'autres rencontres suivront.",
+     "url": "https://matinlibre.com/2026/12/04/arcep-benin-le-conseil-de-regulation-echange-avec-les-associations-de-consommateurs/"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "Le Matinal",
+     "titre": "Agoojiyé, la navette électrique « made in Bénin », présentée à Cotonou",
+     "resume": "Ce prototype de huit places (30 km/h, environ 36 km d'autonomie) doit d'abord transporter le personnel de la zone industrielle de Glo-Djigbé ; le projet annonce plus de 600 emplois.",
+     "url": "https://lematinal.bj/industrie-automobile-au-benin-agoojiye-devoile-au-public/"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "gouv.bj",
+     "titre": "Guides de tourisme : autorisation obligatoire dès le 15 décembre",
+     "resume": "Seuls les guides titulaires d'une autorisation provisoire pourront exercer ; 696 dossiers ont été validés sur 1 029 inscrits au recensement d'octobre.",
+     "url": "https://www.gouv.bj/article/3772/guides-tourisme-compter-decembre-2026-seuls-guides-titulaires-autorisation-pourront-exercer-benin/"
+    },
+    {
+     "date": "2026-12-03",
+     "journal": "Financial Afrik",
+     "titre": "Sénégal : cinq accords énergétiques signés au forum MSGBC de Dakar",
+     "resume": "Le forum pétrole, gaz et électricité s'est tenu du 1er au 3 décembre à Diamniadio, avec des accords impliquant notamment l'Australie, la Russie, l'Iran et l'Algérie.",
+     "url": "https://www.financialafrik.com/2026/12/03/msgbc-2026-cinq-accords-energetiques-signes-a-dakar-sangomar-en-tete-daffiche/"
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "synthese": "L'actualité est marquée par l'examen du budget 2027 (vote le 8 décembre), la disparition officielle de la FCBE fondue dans le Bloc républicain, l'incendie d'un dépôt d'essence à Agla et la suspension de 117 vendeurs de gaz qui ne respectaient pas les prix.",
@@ -1065,110 +1176,6 @@
      "url": "https://beninwebtv.com/monnaie-eco-cedeao-abidjan-conditions-lancement-2027/"
     }
    ]
-  },
-  {
-   "date": "2026-11-18",
-   "synthese": "Le projet de budget 2027 (4 757 milliards FCFA) est au cœur de l'actualité, tout comme la pénurie persistante de gaz domestique et la joie de la qualification des Guépards pour la CAN 2027. À Phnom Penh, le Bénin a été actif au Sommet de la Francophonie.",
-   "articles": [
-    {
-     "date": "2026-11-18",
-     "journal": "Matin Libre",
-     "titre": "Le gaz domestique reste introuvable",
-     "resume": "Les bouteilles de gaz, surtout celles de 6 kg, manquent toujours dans les points de vente ; les autorités promettent une livraison imminente, sans date précise.",
-     "url": "https://matinlibre.com/2026/11/18/benin-le-gaz-domestique-toujours-introuvable/"
-    },
-    {
-     "date": "2026-11-17",
-     "journal": "La Nouvelle Tribune",
-     "titre": "Les Guépards qualifiés pour la CAN 2027",
-     "resume": "Le Bénin est qualifié sans jouer grâce à la victoire du Burkina Faso sur la Mauritanie (3-1) ; la CAN aura lieu en juin-juillet 2027 au Kenya, en Tanzanie et en Ouganda.",
-     "url": "https://lanouvelletribune.info/2026/11/le-benin-se-qualifie-pour-la-can-2027-apres-la-victoire-du-burkina-faso-face-a-la-mauritanie/"
-    },
-    {
-     "date": "2026-11-17",
-     "journal": "La Nouvelle Tribune",
-     "titre": "Wadagni et le dirigeant vietnamien Tô Lâm misent sur riz, cajou et coton",
-     "resume": "Les deux dirigeants se sont vus le 15 novembre à Phnom Penh, au Sommet de la Francophonie, pour développer les échanges agricoles et la coopération portuaire.",
-     "url": "https://lanouvelletribune.info/2026/11/benin-wadagni-et-to-lam-ciblent-trois-filieres-pour-renforcer-leurs-echanges/"
-    },
-    {
-     "date": "2026-11-17",
-     "journal": "Banouto",
-     "titre": "Francophonie : l'élection du secrétaire général reportée d'un an",
-     "resume": "Faute d'accord à Phnom Penh, l'Organisation internationale de la Francophonie (OIF) prolonge d'un an le mandat de Louise Mushikiwabo ; les tensions RDC-Rwanda bloquent le choix.",
-     "url": "https://www.banouto.bj/politique/article/20261117-oif-pourquoi-l-election-du-secretaire-general-est-reportee-d-un-an"
-    },
-    {
-     "date": "2026-11-17",
-     "journal": "La Nation",
-     "titre": "Budget 2027 : les grandes lignes présentées aux députés",
-     "resume": "Le projet de 4 757 milliards FCFA (+14,7 %) vise 7,5 % de croissance ; les députés doivent le voter le 8 décembre.",
-     "url": "https://lanation.bj/actualites/projet-de-loi-de-finances-gestion-2027-le-gouvernement-presente-les-grands-axes-aux-deputes"
-    },
-    {
-     "date": "2026-11-17",
-     "journal": "Le Matinal",
-     "titre": "Numérique : 11,6 milliards FCFA pour le ministère en 2027",
-     "resume": "Le budget du ministère de la Transformation digitale baisse de près de 30 %, surtout parce qu'un grand projet financé de l'extérieur se termine ; hors financements extérieurs, il progresse de 16 %.",
-     "url": "https://lematinal.bj/transformation-digitale-1159-milliards-fcfa-pour-accelerer-la-revolution-numerique-au-benin/"
-    },
-    {
-     "date": "2026-11-17",
-     "journal": "La Nouvelle Tribune",
-     "titre": "SBEE : 1,14 million de clients raccordés",
-     "resume": "La société d'électricité fait le bilan de trois ans de travaux et annonce 120 000 nouveaux branchements financés avec l'AFD.",
-     "url": "https://lanouvelletribune.info/2026/11/benin-la-sbee-fait-le-bilan-de-trois-ans-de-transformation-avec-114-million-de-clients-raccordes/"
-    },
-    {
-     "date": "2026-11-17",
-     "journal": "La Nouvelle Tribune",
-     "titre": "La GDIZ pourrait fabriquer des maillots du FC Barcelone",
-     "resume": "Une usine textile de la zone de Glo-Djigbé discute d'un partenariat avec le club espagnol ; rien n'est encore signé.",
-     "url": "https://lanouvelletribune.info/2026/11/benin-la-gdiz-pourrait-bientot-produire-les-maillots-du-fc-barcelone/"
-    },
-    {
-     "date": "2026-11-17",
-     "journal": "Matin Libre",
-     "titre": "Essence en mini-stations : les vendeurs dénoncent des taxes inégales",
-     "resume": "À Porto-Novo, les revendeurs disent payer plus de 35 FCFA par litre, contre 25 FCFA à Cotonou, et la douane ne délivre plus de quittances aux transporteurs à moto.",
-     "url": "https://matinlibre.com/2026/11/17/mini-stations-au-benin/"
-    },
-    {
-     "date": "2026-11-18",
-     "journal": "Matin Libre",
-     "titre": "Le CES explique trois lois aux populations du Nord",
-     "resume": "Le Conseil économique et social (CES) a lancé à Parakou des séances sur l'orientation agricole, le Code pastoral et le nouveau Code de la route, jusqu'au 19 novembre.",
-     "url": "https://matinlibre.com/2026/11/18/activite-dimpregnation-des-populations-a-la-base-le-ces-engage-le-dialogue-autour-de-trois-lois-majeures-a-parakou/"
-    },
-    {
-     "date": "2026-11-18",
-     "journal": "Matin Libre",
-     "titre": "Cyber Africa Forum : le Bénin salué pour sa cybersécurité",
-     "resume": "La 6e édition s'est tenue à Cotonou les 16 et 17 novembre ; le ministre du Numérique a rappelé la place du Bénin parmi les pays africains les mieux préparés.",
-     "url": "https://matinlibre.com/2026/11/18/cyber-africa-forum-2026-le-ministre-mahuna-akplogan-salue-la-confiance-renouvelee-au-benin/"
-    },
-    {
-     "date": "2026-11-16",
-     "journal": "Bénin Web TV",
-     "titre": "Borgou : 14 jours aux bars avant les contrôles contre la chicha",
-     "resume": "Le préfet rappelle l'interdiction de la chicha (arrêté de 2021) et laisse deux semaines aux gérants de bars pour s'y conformer.",
-     "url": "https://beninwebtv.bj/benin-le-prefet-du-borgou-lance-une-offensive-contre-la-consommation-de-la-chicha-et-accorde-un-moratoire-aux-promoteurs-de-bars/"
-    },
-    {
-     "date": "2026-11-16",
-     "journal": "gouv.bj",
-     "titre": "Le Bénin parmi les 27 destinations à visiter en 2027",
-     "resume": "Le magazine Condé Nast Traveler a retenu le Bénin dans sa sélection mondiale publiée le 13 novembre, à l'approche des Vodun Days de janvier.",
-     "url": "https://www.gouv.bj/article/3743/le-benin-selectionne-parmi-meilleures-destinations-monde-visiter-2027-selon-conde-nast-traveler/"
-    },
-    {
-     "date": "2026-11-16",
-     "journal": "La Nation",
-     "titre": "Intelligence artificielle : le Bénin 3e en Afrique",
-     "resume": "Le pays obtient 2,58 sur 4 à l'indice africain de gouvernance de l'IA 2026, derrière le Rwanda et le Nigeria ; la mise en œuvre reste le point faible.",
-     "url": "https://lanation.bj/actualites/gouvernance-de-lintelligence-artificielle-le-benin-classe-3-en-afrique-avec-258-points-sur-4"
-    }
-   ]
   }
  ],
  "conciergerie": {
@@ -1249,7 +1256,7 @@
      "Société (SARL, SAS) : impôt sur les sociétés de 30 %, avec un minimum de 1 % des recettes (au moins 250 000 FCFA par an).",
      "TVA de 18 % au-delà de 50 millions FCFA de chiffre d'affaires.",
      "Salariés : cotisations CNSS employeur d'environ 15,4 % plus 1 à 4 % de risques professionnels ; 3,6 % à la charge du salarié.",
-     "Taxe de séjour : depuis la loi de finances 2019, elle est collectée par les hôtels « et assimilés » ; vérifier auprès des impôts (DGI) si les logements gérés y sont soumis.",
+     "Taxe de séjour : depuis la loi de finances 2019, elle est collectée par les hôtels « et assimilés » ; vérifier auprès des impôts (DGI) si les logements gérés y sont soumis. À suivre : un projet de loi approuvé en Conseil des ministres le 2 décembre 2026 (pas encore voté) prévoit l'enregistrement obligatoire des hébergements et fait transmettre la taxe de séjour par les plateformes.",
      "Contrats : signer un mandat de gestion écrit avec chaque propriétaire (services, tarifs, clés, responsabilités) et souscrire une assurance responsabilité civile professionnelle.",
      "Depuis le 24 juin 2026, les plateformes numériques qui aident à encaisser des loyers de biens situés au Bénin doivent retenir 12 % du loyer brut (selon VATabout) : à vérifier avec un comptable pour les logements gérés."
     ],
@@ -1269,6 +1276,10 @@
      {
       "nom": "VATabout, retenue de 12 % sur les loyers via les plateformes",
       "url": "https://vatabout.com/fr/benin-regles-fiscales-plateformes-numeriques-retenue-12-loyers"
+     },
+     {
+      "nom": "La Nouvelle Tribune – projet de loi sur l'investissement touristique (4 décembre 2026)",
+      "url": "https://lanouvelletribune.info/2026/12/tourisme-au-benin-un-cadre-renove-pour-liberer-linvestissement-prive-a-lhorizon-2033/"
      }
     ]
    },
@@ -1279,7 +1290,7 @@
     "points": [
      "Propriétaires de locations courte durée : création et gestion des annonces, accueil et remise des clés, ménage et linge, petites réparations, réponses aux voyageurs.",
      "Diaspora et particuliers absents : surveillance d'un logement, paiement de factures, démarches administratives, suivi de chantier avec photos (un lien naturel avec le BTP).",
-     "Visiteurs : accueil à l'aéroport, chauffeur, réservation d'hôtels et de sorties, accompagnement pendant les Vodun Days.",
+     "Visiteurs : accueil à l'aéroport, chauffeur, réservation d'hôtels et de sorties, accompagnement pendant les Vodun Days. Pour les visites guidées, ne travailler qu'avec des guides titulaires de l'autorisation obligatoire depuis le 15 décembre 2026 (vérifiable sur recensementguide.bj).",
      "Entreprises : accueil de visiteurs étrangers, organisation de séminaires, transport et logistique d'événements.",
      "Services à la carte pour les habitants pressés : courses, pressing, prise de rendez-vous."
     ],
@@ -1287,6 +1298,10 @@
      {
       "nom": "ED Prestige, conciergerie à Cotonou",
       "url": "https://ed-prestige.com/"
+     },
+     {
+      "nom": "Gouvernement du Bénin – autorisation des guides de tourisme",
+      "url": "https://www.gouv.bj/article/3772/guides-tourisme-compter-decembre-2026-seuls-guides-titulaires-autorisation-pourront-exercer-benin/"
      }
     ]
    },
@@ -1397,6 +1412,46 @@
    "Préparer une offre spéciale Vodun Days (2 au 9 janvier 2027)"
   ],
   "actus": [
+   {
+    "date": "2026-12-04",
+    "titre": "Guides de tourisme : autorisation obligatoire à partir du 15 décembre",
+    "resume": "Dès le 15 décembre 2026, seuls les guides munis d'une autorisation provisoire d'exercice pourront travailler ; les agences et réceptifs sont priés de ne faire appel qu'à eux, et chacun peut vérifier sur recensementguide.bj. Une formation nationale suivra à partir de mai 2027.",
+    "idee": "Constituer dès maintenant une liste de guides autorisés (vérifiés sur recensementguide.bj) à proposer aux clients pour les Vodun Days.",
+    "source": "Bénin Web TV / gouv.bj",
+    "url": "https://beninwebtv.bj/benin-guides-tourisme-autorisation-obligatoire-15-decembre/"
+   },
+   {
+    "date": "2026-12-04",
+    "titre": "Projet de loi tourisme : enregistrement des hébergements et taxe de séjour via les plateformes",
+    "resume": "Approuvé en Conseil des ministres le 2 décembre et transmis aux députés, ce texte vise 2,5 millions de visiteurs étrangers par an d'ici 2033. Il prévoit un guichet unique d'agrément, l'enregistrement obligatoire des hébergements et oblige les plateformes à transmettre les données de fréquentation et la taxe de séjour ; il n'est pas encore voté.",
+    "idee": "Recenser dès maintenant les logements gérés avec leurs papiers (titre, adresse, propriétaire) pour pouvoir les enregistrer vite quand la loi sera adoptée.",
+    "source": "La Nouvelle Tribune",
+    "url": "https://lanouvelletribune.info/2026/12/tourisme-au-benin-un-cadre-renove-pour-liberer-linvestissement-prive-a-lhorizon-2033/"
+   },
+   {
+    "date": "2026-12-04",
+    "titre": "Internet fibre : installation offerte en décembre à Cotonou et Abomey-Calavi",
+    "resume": "Jusqu'au 31 décembre, CanalBox offre les frais d'installation de la fibre (habituellement 5 000 FCFA), avec des forfaits à 15 000 FCFA par mois (50 Mbps) ou 30 000 FCFA (200 Mbps), selon le quartier ; Canal+ propose aussi son décodeur à 3 000 FCFA.",
+    "idee": "Profiter du mois pour équiper en wifi rapide les logements gérés : c'est l'un des premiers critères des voyageurs de la diaspora.",
+    "source": "La Nouvelle Tribune",
+    "url": "https://lanouvelletribune.info/2026/12/fetes-de-fin-dannee-canal-et-canalbox-multiplient-les-offres-pour-faire-plaisir-aux-beninois/"
+   },
+   {
+    "date": "2026-12-04",
+    "titre": "États-Unis : Santa Ana veut lever son interdiction, Mendocino relève sa taxe",
+    "resume": "Santa Ana (Californie) a lancé l'abrogation de son interdiction des locations courte durée, tandis que Mendocino portera sa taxe sur les hôtels et locations de vacances de 12 % à 14 % le 1er avril 2027.",
+    "idee": "Prévoir dans le mandat de gestion une clause qui répercute automatiquement toute nouvelle taxe de séjour sur le prix payé par le voyageur.",
+    "source": "STRisker",
+    "url": "https://writing.strisker.com/short-term-rentals-weekly-briefing-november-30-december-04-2026-48/"
+   },
+   {
+    "date": "2026-12-04",
+    "titre": "Augusta (États-Unis) : limiter les locations courte durée, projet suspendu",
+    "resume": "Un projet qui aurait restreint les locations courte durée dans la plupart des quartiers résidentiels, avec enregistrement et permis, a été retiré pour être réexaminé ; il faisait suite à une fusillade mortelle dans un logement loué.",
+    "idee": "Rédiger un règlement intérieur clair (fêtes interdites, nombre de personnes, voisinage) pour protéger les propriétaires et éviter les plaintes.",
+    "source": "WiseVoter",
+    "url": "https://wisevoter.com/world/us/ga/augusta/2026/12/04/augusta-short-term-rental-zoning-rules"
+   },
    {
     "date": "2026-12-01",
     "titre": "Voyageurs : déclaration en ligne de l'argent liquide aux frontières",
@@ -1676,46 +1731,6 @@
     "idee": "Anticiper la demande d'hébergement début décembre et proposer aux voyageurs un petit guide des soirées du festival.",
     "source": "Gouvernement du Bénin",
     "url": "https://www.gouv.bj/article/3737/cotonou-comedy-festival-2026-benin-renforce-ambition-faire-humour-veritable-industrie-culturelle-cotonou-abomey-calavi-parakou-accueille-activites-decembre-2026-/"
-   },
-   {
-    "date": "2026-11-10",
-    "titre": "Airbnb teste la réservation d'un ménage depuis l'annonce",
-    "resume": "Aux États-Unis, Airbnb teste avec Turno la réservation d'un agent d'entretien directement depuis les réglages de l'annonce ; en Italie et en Espagne, il teste l'enregistrement des voyageurs dans l'application avec Chekin, gratuitement pour les hôtes.",
-    "idee": "Le ménage entre deux séjours devient un service que les plateformes veulent vendre : soigner la qualité et la réactivité de son équipe de ménage pour rester indispensable.",
-    "source": "Rental Scale-Up",
-    "url": "https://www.rentalscaleup.com/airbnb-host-services-turno-chekin-pilots/"
-   },
-   {
-    "date": "2026-11-10",
-    "titre": "Airbnb s'ouvre aux réservations professionnelles via les agences de voyage d'affaires",
-    "resume": "La plateforme Perk est la première à brancher Airbnb dans ses outils : les salariés réservent un logement dans le respect de la politique de leur entreprise. Les nuitées Airbnb chez Perk ont presque doublé en deux ans, pour des séjours de 9 nuits en moyenne.",
-    "idee": "Préparer une offre « séjour d'affaires » (wifi fiable, bureau, facture au nom de l'entreprise) pour les cadres en mission à Cotonou et à Glo-Djigbé.",
-    "source": "Skift",
-    "url": "https://skift.com/2026/11/10/airbnb-opens-its-api-to-business-travel-starting-with-perk-exclusive/"
-   },
-   {
-    "date": "2026-11-10",
-    "titre": "Conciergerie numérique : la technologie, oui, mais avec un humain derrière",
-    "resume": "Un article sud-africain présente les écrans de conciergerie numérique (réservations, room service, plus de 20 langues) comme la grande tendance hôtelière de 2027. Il cite une enquête mondiale de Mews selon laquelle 89 % des voyageurs veulent une technologie discrète ou mêlée au service humain, et 75 % jugent le personnel indispensable.",
-    "idee": "Proposer aux voyageurs un livret d'accueil numérique multilingue, tout en gardant un contact humain joignable sur WhatsApp à toute heure.",
-    "source": "TechFinancials",
-    "url": "https://techfinancials.co.za/2026/11/10/digital-concierge-services-are-the-big-hospitality-trend-for-2027/"
-   },
-   {
-    "date": "2026-11-09",
-    "titre": "Le Bénin vise 2,5 millions de visiteurs étrangers par an d'ici 2033",
-    "resume": "Le programme 2026-2033 du président Wadagni veut doubler le poids du tourisme dans l'économie. Il prévoit une plateforme nationale de réservation et de paiement en ligne avec notation des prestataires, une offre d'hébergement plus variée (maisons de charme, auberges, logements familiaux) et des baisses ciblées de droits de douane et de TVA (taxe sur la valeur ajoutée) pour qui investit dans l'hébergement.",
-    "idee": "Préparer dès maintenant des logements bien notés et un dossier propre pour être parmi les premiers référencés sur la future plateforme nationale de réservation.",
-    "source": "Le Matinal",
-    "url": "https://lematinal.bj/tourisme-le-benin-vise-25-millions-de-visiteurs-en-2033/"
-   },
-   {
-    "date": "2026-11-09",
-    "titre": "Airbnb : chiffre d'affaires en hausse de 19 %, mais plus d'annulations",
-    "resume": "Au troisième trimestre 2026, Airbnb a encaissé 4,9 milliards de dollars, sa plus forte croissance depuis plus de trois ans, portée notamment par l'option « réserver maintenant, payer plus tard ». Revers de la médaille : le taux d'annulation est passé d'environ 16 % à 19 %.",
-    "idee": "Choisir une politique d'annulation plus ferme pour les dates très demandées (Vodun Days, fêtes de fin d'année) afin de limiter les réservations fantômes.",
-    "source": "ShortTermRentalz",
-    "url": "https://shorttermrentalz.com/news/supplier-news/airbnb-2026-financial-report/"
    }
   ]
  },
@@ -1791,11 +1806,32 @@
    "rubrique": "btp"
   },
   {
+   "date": "2026-12-15",
+   "titre": "Guides de tourisme : autorisation obligatoire",
+   "detail": "À partir de cette date, seuls les guides titulaires d'une autorisation provisoire peuvent exercer ; vérification possible sur recensementguide.bj.",
+   "url": "https://www.gouv.bj/article/3772/guides-tourisme-compter-decembre-2026-seuls-guides-titulaires-autorisation-pourront-exercer-benin/",
+   "rubrique": "conciergerie"
+  },
+  {
+   "date": "2026-12-16",
+   "titre": "Togo : date limite des offres pour le contrôle des pistes rurales",
+   "detail": "Dernier jour pour déposer une offre pour les dix missions de surveillance des travaux de pistes rurales prévues en 2027.",
+   "url": "https://www.togofirst.com/fr/btp/0412-20858-pistes-rurales-le-togo-prepare-dix-missions-de-surveillance-des-travaux-en-2027",
+   "rubrique": "btp"
+  },
+  {
    "date": "2026-12-19",
    "titre": "Premier vol spécial Paris–Cotonou de Bénin Tours",
    "detail": "Premier des quatre vols spéciaux des fêtes (puis 26 décembre, 3 et 9 janvier) : un afflux de diaspora à accueillir.",
    "url": "https://beninwebtv.bj/vols-paris-cotonou-fetes-vodun-days-2027-reservation/",
    "rubrique": "conciergerie"
+  },
+  {
+   "date": "2026-12-31",
+   "titre": "Route des Pêches : date limite de démarrage des constructions",
+   "detail": "Les attributaires de parcelles commerciales entre Marie Stella et Adounko doivent avoir lancé leurs travaux, sous peine de perdre leur parcelle ; les bâtiments devront être achevés fin 2028.",
+   "url": "https://beninwebtv.com/route-des-peches-les-attributaires-rappeles-a-lecheance-du-31-decembre-2026-pour-construire/",
+   "rubrique": "btp"
   },
   {
    "date": "2027-01-02",
