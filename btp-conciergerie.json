@@ -1,8 +1,44 @@
 {
- "derniereMaj": "2026-12-05T04:51:56Z",
+ "derniereMaj": "2026-12-07T04:52:28Z",
  "btp": {
-  "synthese": "Au Bénin, l'énergie et la voirie dominent : centrale algérienne de 40 MW à Maria-Gléta, nouveaux bitumages à Abomey et forte demande de financements verts ; ailleurs, l'énergie tire aussi les grands programmes d'infrastructures.",
+  "synthese": "Au Bénin, l'énergie reste au premier plan avec le grand marché d'électrification rurale de 376 localités, tandis que l'État promet de débloquer 16 250 dossiers fonciers ; chez les voisins, lignes électriques et bâtiments publics se multiplient.",
   "actus": [
+   {
+    "date": "2026-12-06",
+    "zone": "Bénin",
+    "titre": "Électrification rurale : la SBEE cherche des entreprises pour 376 localités",
+    "resume": "Pour la deuxième phase du Projet d'électrification rurale (PERU II), la SBEE (Société béninoise d'énergie électrique) lance un marché d'extension de réseau dans 376 localités, estimé à 44,065 milliards FCFA hors taxes. Les offres sont attendues le 11 février 2027 à 10 heures.",
+    "retenir": "Gros marché de lignes et de branchements dans tout le pays : bonne piste pour les entreprises et sous-traitants en génie électrique.",
+    "source": "Bénin Web TV",
+    "url": "https://beninwebtv.bj/benin-electrification-rurale-peru-ii-marche-376-localites/"
+   },
+   {
+    "date": "2026-12-05",
+    "zone": "Afrique",
+    "titre": "Côte d'Ivoire : première pierre d'une agence de l'assurance maladie à Odienné",
+    "resume": "La CNAM (Caisse nationale d'assurance maladie) a lancé le 5 décembre la construction de son agence régionale à Odienné, sur un terrain de 3 200 m², avec un bâtiment principal de plus de 900 m². La livraison est visée pour décembre 2027.",
+    "retenir": "Exemple de bâtiment administratif de taille moyenne réalisé en un an, un format courant dans les marchés publics de la région.",
+    "source": "Koaci",
+    "url": "https://www.koaci.com/article/2026/12/05/cote-divoire/societe/cote-divoire-protection-sociale-lancement-des-travaux-de-construction-de-la-future-agence-regionale-de-la-cnam-a-odienne-pour-rapprocher-la-cmu-des-populations_203375.html"
+   },
+   {
+    "date": "2026-12-04",
+    "zone": "Afrique",
+    "titre": "Togo : appel d'offres pour une ligne haute tension Légbassito–Notsé–Kpalimé",
+    "resume": "Le Togo prépare une liaison électrique de 161 kV (kilovolts) entre Légbassito, Notsé et Kpalimé, dans un investissement de 60 millions de dollars soutenu par la Banque mondiale (projet IDEA). L'appel d'offres est paru le 2 décembre, réponses jusqu'au 27 janvier 2027 à 10 heures.",
+    "retenir": "Un chantier de lignes et de postes électriques chez le voisin, ouvert aux entreprises de la sous-région.",
+    "source": "Togo First",
+    "url": "https://www.togofirst.com/fr/energies/0412-20855-togo-un-appel-d-offres-de-60-millions-pour-relier-legbassito-notse-et-kpalime-en-haute-tension"
+   },
+   {
+    "date": "2026-12-04",
+    "zone": "Monde",
+    "titre": "États-Unis : Clayco crée une branche dédiée aux stades",
+    "resume": "Le constructeur Clayco, qui a déclaré 8,1 milliards de dollars de chiffre d'affaires en 2025, lance Clayco Sports, dirigée par Bob Hart, ancien d'Aecom Hunt, avec une équipe de conception de stades menée par l'architecte Dan Meis.",
+    "retenir": "Les équipements sportifs deviennent un métier à part entière, un signal utile alors que le Bénin investit lui aussi dans ses stades.",
+    "source": "Construction Briefing",
+    "url": "https://www.constructionbriefing.com/news/clayco-launches-new-arm-for-sports-venue-construction/8138351.article"
+   },
    {
     "date": "2026-12-04",
     "zone": "Bénin",
@@ -33,6 +69,24 @@
    {
     "date": "2026-12-03",
     "zone": "Bénin",
+    "titre": "Foncier : l'État veut écouler 16 250 dossiers de titres en quatre mois",
+    "resume": "Décidé au Conseil des ministres du 2 décembre, ce plan vise les dossiers bloqués à l'ANDF (Agence nationale du domaine et du foncier) : 13 740 demandes attendant un bornage contradictoire, 510 un avis de préemption et 2 000 certificats d'enregistrement cadastral.",
+    "retenir": "Des titres fonciers débloqués plus vite, c'est des terrains plus sûrs à vendre, financer et construire ; les géomètres seront très sollicités.",
+    "source": "La Nouvelle Tribune",
+    "url": "https://lanouvelletribune.info/2026/12/benin-le-gouvernement-veut-accelerer-la-delivrance-des-titres-fonciers/"
+   },
+   {
+    "date": "2026-12-03",
+    "zone": "Monde",
+    "titre": "États-Unis : le Congrès vote une grande réforme des autorisations de chantiers",
+    "resume": "Le 1er décembre, la Chambre a adopté par 249 voix contre 176 la version du Sénat d'une loi qui impose de boucler les études d'impact environnemental en deux ans et limite à 150 jours de nombreux recours en justice. Le texte part à la signature du président.",
+    "retenir": "Les grands projets américains pourraient démarrer plus vite, ce qui pèsera sur la demande mondiale en acier, ciment et engins.",
+    "source": "Construction Briefing",
+    "url": "https://www.constructionbriefing.com/news/3-headlines-and-teasers-us-congress-passes-major-infrastructure-permitting-overhaul/8138105.article"
+   },
+   {
+    "date": "2026-12-03",
+    "zone": "Bénin",
     "titre": "Abomey : nouveaux travaux de bitumage et de pavage pour douze mois",
     "resume": "Le site a été remis le 2 décembre à l'entreprise Adeoti SA pour bitumer les axes Adja-Gare–Sogon et Adja-Gare–voie asphaltée Adandokpodji et paver une bretelle, sous la conduite de la SIRAT (Société des infrastructures routières et de l'aménagement du territoire) ; le contrôle est confié à Beci BTP SA.",
     "retenir": "Le programme de voirie urbaine continue dans les villes secondaires : des marchés de sous-traitance (matériaux, transport, pavés) s'ouvrent localement.",
@@ -47,6 +101,15 @@
     "retenir": "La robotisation de chantier progresse : à suivre comme tendance, même si elle reste loin des réalités béninoises pour l'instant.",
     "source": "Construction Briefing",
     "url": "https://www.constructionbriefing.com/news/four-legged-construction-robots-set-for-live-site-debut/8138235.article"
+   },
+   {
+    "date": "2026-12-02",
+    "zone": "Afrique",
+    "titre": "Togo : l'armateur Hapag-Lloyd ouvre son propre bureau à Lomé",
+    "resume": "Le géant allemand du transport maritime a inauguré le 1er décembre un bureau à Lomé. Le port de Lomé a traité environ 2,4 millions de conteneurs (EVP, équivalent vingt pieds) en 2025, contre 2,06 millions en 2024, soit 16 % de plus.",
+    "retenir": "La concurrence entre les ports de Lomé et Cotonou se joue aussi sur les services : à suivre pour les délais et coûts d'importation des matériaux.",
+    "source": "Togo First",
+    "url": "https://www.togofirst.com/fr/logistique/0212-20840-togo-hapag-lloyd-ouvre-un-bureau-a-lome-sur-fond-de-progression-du-trafic-portuaire"
    },
    {
     "date": "2026-12-02",
@@ -479,73 +542,114 @@
     "retenir": "Rappel utile : une procédure de marché public mal contrôlée peut être annulée même après le choix d'un attributaire.",
     "source": "Togo First",
     "url": "https://www.togofirst.com/fr/services-publics/1911-20690-togo-l-arcop-annule-la-procedure-d-attribution-de-la-collecte-des-recettes-au-pont-d-agome-glozou"
-   },
-   {
-    "date": "2026-11-19",
-    "zone": "Afrique",
-    "titre": "Port de Lomé : un guichet numérique unique remplacera les plateformes actuelles",
-    "resume": "Un arrêté publié au Journal officiel le 28 octobre crée un système communautaire portuaire (PCS) qui remplacera le GUCE et le GUFORD, les guichets numériques actuels. Aucune date de mise en service n'est encore fixée.",
-    "retenir": "Lomé modernise ses démarches portuaires, ce qui accentue la concurrence avec le port de Cotonou.",
-    "source": "Togo First",
-    "url": "https://www.togofirst.com/fr/logistique/1911-20689-port-de-lome-un-nouveau-guichet-numerique-va-remplacer-les-plateformes-guce-et-guford"
-   },
-   {
-    "date": "2026-11-19",
-    "zone": "Bénin",
-    "titre": "Lac Nokoué : dragage, deux îles artificielles et des couloirs de navigation",
-    "resume": "Le ministre du Cadre de vie, Georges Alé, a présenté le 18 novembre, avec l'ambassadeur des Pays-Bas, le projet d'aménagement du lac : dragage des zones envasées, création de deux îles pour le tourisme et les loisirs avec une partie des sédiments, et couloirs de navigation entre Porto-Novo et Abomey-Calavi. Aucun montant n'a été annoncé.",
-    "retenir": "Dragage, quais et aménagements touristiques : un futur marché pour les entreprises de travaux maritimes et de génie civil.",
-    "source": "La Nouvelle Tribune",
-    "url": "https://lanouvelletribune.info/2026/11/benin-deux-iles-artificielles-annoncees-dans-le-projet-damenagement-du-lac-nokoue/"
-   },
-   {
-    "date": "2026-11-19",
-    "zone": "Afrique",
-    "titre": "Gabon : 41 millions d'euros de la BEI pour les déchets du Grand Libreville",
-    "resume": "La Banque européenne d'investissement (BEI) a approuvé le 18 novembre un prêt pour un programme de 82 millions d'euros : collecte et traitement des déchets, avec un pôle à Nkoltang et la fermeture prévue de la décharge de Mindoubé.",
-    "retenir": "L'assainissement urbain attire les bailleurs : un créneau pour les entreprises de génie civil et d'environnement.",
-    "source": "La Marina",
-    "url": "https://lamarina.bj/2026/11/19/gabon-un-financement-europeen-de-41-millions-deuros-pour-assainir-le-grand-libreville/"
-   },
-   {
-    "date": "2026-11-18",
-    "zone": "Monde",
-    "titre": "France : Eiffage, Bouygues et Vinci proches d'un contrat de 14 milliards d'euros",
-    "resume": "Selon Les Échos, EDF s'apprête à confier aux trois groupes le génie civil des futurs réacteurs nucléaires EPR2, pour environ 14 milliards d'euros ; la décision définitive est attendue en décembre.",
-    "retenir": "Ce serait l'un des plus gros contrats de BTP en Europe, preuve du retour des grands chantiers énergétiques.",
-    "source": "Boursorama",
-    "url": "https://www.boursorama.com/bourse/actualites/eiffage-bouygues-et-vinci-proches-d-un-contrat-de-14-milliards-d-euros-avec-edf-aa8a46a483c4a95cc350b9a5394b4d3a"
-   },
-   {
-    "date": "2026-11-17",
-    "zone": "Afrique",
-    "titre": "Afrique de l'Ouest : la course aux ports s'accélère, le Nigeria lance Bakassi",
-    "resume": "Le Nigeria a posé la première pierre du port en eau profonde de Bakassi (3,5 milliards de dollars) le 13 novembre, et le Ghana a commencé un quai de 300 m à Takoradi. Les analystes prévoient pourtant une légère baisse du trafic de conteneurs africain en 2026 avant une reprise d'ici 2030.",
-    "retenir": "Les ports se multiplient dans la région : leur rentabilité dépendra des routes et du rail qui les relient à l'intérieur.",
-    "source": "Agence Ecofin",
-    "url": "https://www.ecofinagency.com/news-infrastructures/1711-60897-port-building-boom-across-west-africa-tests-whether-cargo-demand-can-justify-the-spending"
-   },
-   {
-    "date": "2026-11-17",
-    "zone": "Bénin",
-    "titre": "SBEE : 1,14 million de clients et un réseau en pleine extension",
-    "resume": "La Société béninoise d'énergie électrique (SBEE) dit compter 4 711 postes électriques, 18 000 km de câbles et 1,14 million de clients raccordés. Des conventions de 61,9 milliards FCFA signées avec l'Agence française de développement (AFD) en octobre financent notamment 52,1 milliards de travaux d'extension.",
-    "retenir": "Environ 120 000 nouveaux branchements sont prévus dans 750 localités : du travail en vue pour les entreprises de réseaux électriques et de génie civil.",
-    "source": "La Nouvelle Tribune",
-    "url": "https://lanouvelletribune.info/2026/11/benin-la-sbee-fait-le-bilan-de-trois-ans-de-transformation-avec-114-million-de-clients-raccordes/"
-   },
-   {
-    "date": "2026-11-17",
-    "zone": "Bénin",
-    "titre": "Budget 2027 : 4 757 milliards FCFA présentés aux députés",
-    "resume": "Le gouvernement a présenté le 16 novembre aux députés un projet de loi de finances 2027 de 4 757 milliards FCFA, en hausse de 14,7 %, avec une croissance visée de 7,5 % et un déficit de 2,8 % du PIB.",
-    "retenir": "Le vote est prévu le 8 décembre : c'est ce budget qui fixera le volume des chantiers publics lancés en 2027.",
-    "source": "La Nation",
-    "url": "https://lanation.bj/actualites/projet-de-loi-de-finances-gestion-2027-le-gouvernement-presente-les-grands-axes-aux-deputes"
    }
   ]
  },
  "presse": [
+  {
+   "date": "2026-12-07",
+   "synthese": "Le premier congrès du Bloc républicain domine le week-end, avec la réélection de Bio Tchané et les propositions de dialogue des Démocrates ; côté vie pratique, le permis à points se précise, la police met en garde avant les fêtes et un grand marché d'électricité rurale est lancé.",
+   "articles": [
+    {
+     "date": "2026-12-05",
+     "journal": "La Nouvelle Tribune",
+     "titre": "Bio Tchané réélu à la tête du Bloc républicain",
+     "resume": "Au premier congrès ordinaire du parti, samedi 5 décembre, Abdoulaye Bio Tchané a été reconduit pour cinq ans, avec une nouvelle équipe de 19 membres.",
+     "url": "https://lanouvelletribune.info/2026/12/benin-bio-tchane-reelu-a-la-tete-du-bloc-republicain-voici-les-membres-de-sa-nouvelle-equipe/"
+    },
+    {
+     "date": "2026-12-06",
+     "journal": "RFI (via allAfrica)",
+     "titre": "Le Bloc républicain dresse un bilan positif de ses huit ans",
+     "resume": "Devenu la deuxième force de l'Assemblée, le BR dirige une trentaine des 77 communes et a absorbé l'ancien parti d'opposition FCBE.",
+     "url": "https://fr.allafrica.com/stories/202612060045.html"
+    },
+    {
+     "date": "2026-12-06",
+     "journal": "La Nouvelle Tribune",
+     "titre": "Dialogue politique : Les Démocrates font six propositions au BR",
+     "resume": "Invité au congrès du Bloc républicain le 5 décembre, le parti d'opposition a présenté six propositions d'apaisement, comme il l'avait fait le 14 novembre auprès de l'UP-R.",
+     "url": "https://lanouvelletribune.info/2026/12/benin-apres-lup-r-les-democrates-font-des-propositions-au-br-pour-le-dialogue-politique/"
+    },
+    {
+     "date": "2026-12-06",
+     "journal": "La Nouvelle Tribune",
+     "titre": "Permis à points : un essai prévu vers fin 2027",
+     "resume": "Selon l'ANaTT (Agence nationale des transports terrestres), les conducteurs ayant plus de deux ans de permis partiront avec 12 points ; une contravention coûtera un ou deux points, un délit quatre à six.",
+     "url": "https://lanouvelletribune.info/2026/12/permis-a-points-au-benin-lanatt-donne-des-precisions-sur-les-preparatifs-en-cours/"
+    },
+    {
+     "date": "2026-12-06",
+     "journal": "La Nouvelle Tribune",
+     "titre": "Commerce régional : 16,8 milliards FCFA d'exportations vers la CEDEAO au 3e trimestre",
+     "resume": "D'après l'INStaD (institut de la statistique), cela représente 10,4 % des exportations, surtout vers le Ghana, le Nigéria et le Togo ; les achats du Bénin dans la région atteignent 73,3 milliards FCFA.",
+     "url": "https://lanouvelletribune.info/2026/12/cedeao-les-exportations-du-benin-atteignent-168-milliards-fcfa-au-troisieme-trimestre-2026/"
+    },
+    {
+     "date": "2026-12-05",
+     "journal": "La Nouvelle Tribune",
+     "titre": "Fêtes de fin d'année : un réseau de braqueurs venu du Nigéria démantelé",
+     "resume": "La Police républicaine a interpellé six personnes en deux opérations, dont deux à Porto-Novo le 3 décembre ; elles préparaient des braquages dans le Grand Nokoué pendant les fêtes.",
+     "url": "https://lanouvelletribune.info/2026/12/benin-un-reseau-criminel-en-provenance-du-nigeria-demantele-par-la-police-republicaine/"
+    },
+    {
+     "date": "2026-12-06",
+     "journal": "Le Matinal",
+     "titre": "Pollution marine : le Bénin et le Togo créent une commission commune",
+     "resume": "Après une concertation le 3 décembre à Cotonou, les deux pays mettent en place une commission bipartite pour une stratégie et un plan d'action contre la pollution qui traverse la frontière.",
+     "url": "https://lematinal.bj/pollution-marine-le-benin-et-le-togo-unissent-leurs-forces/"
+    },
+    {
+     "date": "2026-12-06",
+     "journal": "Bénin Web TV",
+     "titre": "Alerte aux orages dans sept départements du Sud",
+     "resume": "Météo-Bénin a lancé dimanche une alerte de faible gravité pour des orages et des pluies, valable de 16 h à 23 h.",
+     "url": "https://beninwebtv.bj/benin-orages-pluies-sept-departements-6-decembre-2026/"
+    },
+    {
+     "date": "2026-12-06",
+     "journal": "Bénin Web TV",
+     "titre": "Électricité rurale : marché de 44 milliards FCFA pour 376 localités",
+     "resume": "La SBEE lance la deuxième phase du projet PERU et attend les offres des entreprises jusqu'au 11 février 2027.",
+     "url": "https://beninwebtv.bj/benin-electrification-rurale-peru-ii-marche-376-localites/"
+    },
+    {
+     "date": "2026-12-06",
+     "journal": "La Nouvelle Tribune",
+     "titre": "Football : 40 candidats retenus pour former des officiers de sécurité des stades",
+     "resume": "La Fédération béninoise de football organise cette formation les 10, 11 et 12 décembre à Cotonou ; les frais de 100 000 FCFA sont à payer d'ici le 8 décembre.",
+     "url": "https://lanouvelletribune.info/2026/12/benin-la-fbf-retient-40-candidats-pour-la-formation-des-officiers-de-la-surete-et-de-la-securite/"
+    },
+    {
+     "date": "2026-12-04",
+     "journal": "Le Matinal",
+     "titre": "Gouvernance d'Internet : vie privée et liberté d'expression au programme",
+     "resume": "La 9e École sur la gouvernance de l'Internet au Bénin a ouvert sa deuxième session le 3 décembre à Cotonou, pour deux jours d'échanges sur les droits en ligne.",
+     "url": "https://lematinal.bj/9eme-edition-de-lecole-sur-la-gouvernance-de-linternet-au-benin-les-droits-humains-au-coeur-des-travaux/"
+    },
+    {
+     "date": "2026-12-03",
+     "journal": "Matin Libre",
+     "titre": "Canal+ et CanalBox baissent leurs prix pour décembre",
+     "resume": "Jusqu'au 31 décembre, le décodeur Canal+ est à 3 000 FCFA avec la formule Access, et CanalBox supprime ses frais d'accès à Internet (5 000 FCFA auparavant).",
+     "url": "https://matinlibre.com/2026/12/03/offres-de-fin-dannee-canal-et-canalbox-cassent-les-prix/"
+    },
+    {
+     "date": "2026-12-07",
+     "journal": "Bénin Web TV",
+     "titre": "Togo : 1 730 tracteurs pour un vaste programme agricole",
+     "resume": "Lancé le 5 décembre à Kara, ce programme de mécanisation et d'irrigation coûte 105,75 milliards FCFA ; la première phase compte aussi 537 motoculteurs et 730 kits d'irrigation.",
+     "url": "https://beninwebtv.bj/togo-promai-1730-tracteurs-mecanisation-irrigation/"
+    },
+    {
+     "date": "2026-12-06",
+     "journal": "Financial Afrik",
+     "titre": "Mauritanie : Nouakchott dément le départ de BP du projet gazier GTA",
+     "resume": "Les autorités démentent toute notification officielle de retrait du géant pétrolier du gisement offshore Grand Tortue Ahmeyim, partagé avec le Sénégal.",
+     "url": "https://www.financialafrik.com/2026/12/06/gaz-offshore-nouakchott-dement-tout-depart-annonce-de-bp-sur-le-projet-gta/"
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "synthese": "Les suites du Conseil des ministres du 2 décembre dominent : recrutement des aspirants enseignants, fin des papiers demandés deux fois, nouveaux responsables territoriaux et Lionel Zinsou conseiller du président ; côté vie pratique, l'inflation remonte à 2,5 % et onze médicaments sont suspendus.",
@@ -1065,117 +1169,6 @@
      "url": "https://lanouvelletribune.info/2026/11/electricite-au-benin-leandre-houngbedji-devoile-ce-que-prevoit-le-pag-2026-2033/"
     }
    ]
-  },
-  {
-   "date": "2026-11-21",
-   "synthese": "L'examen du budget 2027 à l'Assemblée domine (écoles, cantines, recrutement des aspirants enseignants), avec la vie chère (gaz, essence) et une série de saisies de drogue et d'explosifs.",
-   "articles": [
-    {
-     "date": "2026-11-20",
-     "journal": "La Nation",
-     "titre": "Budget 2027 : 212,26 milliards FCFA pour la maternelle et le primaire",
-     "resume": "Le budget du ministère progresse de 4,66 % ; la hausse vient surtout des cantines scolaires, qui passent de 33,67 à 41,41 milliards FCFA.",
-     "url": "https://lanation.bj/actualites/assemblee-nationale-21226-milliards-f-cfa-pour-les-enseignements-maternel-et-primaire"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "La Nation",
-     "titre": "Enseignement secondaire : 124,8 milliards FCFA en 2027",
-     "resume": "Le ministre Clément Kouchadé justifie la hausse de 5,55 % notamment par la gratuité de la scolarité des filles étendue au second cycle.",
-     "url": "https://lanation.bj/actualites/assemblee-nationale-clement-kouchade-devoile-les-priorites-de-lenseignement-secondaire"
-    },
-    {
-     "date": "2026-11-19",
-     "journal": "Banouto",
-     "titre": "Les aspirants enseignants (AME) seront recrutés sur le budget 2027",
-     "resume": "Le recrutement se fera par vagues, en commençant par la promotion 2019, qui représente plus de la moitié des aspirants.",
-     "url": "https://www.banouto.bj/societe/article/20261119-education-au-benin-les-ames-bientot-recrutes-sur-le-budget-2027-retour-sur-les-etapes-du-processus"
-    },
-    {
-     "date": "2026-11-18",
-     "journal": "La Nouvelle Tribune",
-     "titre": "Gaz domestique : un navire de butane arrivé au port",
-     "resume": "Le porte-parole du gouvernement annonce le déchargement d'un navire de gaz et promet une baisse des prix une fois les recharges disponibles partout.",
-     "url": "https://lanouvelletribune.info/2026/11/gaz-au-benin-leandre-houngbedji-annonce-larrivee-dun-navire-pour-soulager-les-consommateurs/"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "Matin Libre",
-     "titre": "Essence de contrebande : le litre entre 800 et 900 FCFA",
-     "resume": "Le président des vendeurs attribue la flambée aux tensions internationales et aux perturbations au Nigeria ; le journal juge ces explications peu convaincantes.",
-     "url": "https://matinlibre.com/2026/11/20/constante-fluctuation-des-prix-de-lessence-de-contrebande-henri-assogba-a-court-dexplications-convaincantes/"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "La Nouvelle Tribune",
-     "titre": "Eau en sachet : une étude inquiétante",
-     "resume": "Sur 70 unités étudiées dans le Sud, 70 % utilisent des forages sans autorisation et près de deux échantillons sur trois dépassent les normes de germes.",
-     "url": "https://lanouvelletribune.info/2026/11/pure-water-quelle-eau-en-sachet-nous-vend-on-au-benin/"
-    },
-    {
-     "date": "2026-11-19",
-     "journal": "Banouto",
-     "titre": "Redevance déchets : des kiosques d'aide dans le Grand Nokoué",
-     "resume": "La société de gestion des déchets (SGDS) ouvre des points d'information à Cotonou, Porto-Novo, Ouidah et Abomey-Calavi, en semaine.",
-     "url": "https://www.banouto.bj/societe/article/20261119-grand-nokoue-la-sgds-met-en-place-des-kiosques-dinformation-et-dassistance-pour-accompagner-les-populations"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "Le Matinal",
-     "titre": "Foncier : l'ANDF ouvre un pôle d'accueil des usagers",
-     "resume": "L'Agence nationale du domaine et du foncier a inauguré le 18 novembre un service d'accueil avec centre d'appels et un point focal par département.",
-     "url": "https://lematinal.bj/services-domaniaux-et-fonciers-landf-ouvre-un-pole-daccueil-et-daccompagnement-des-usagers/"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "Bénin Web TV",
-     "titre": "Douane : explosifs, drogue et devises saisis",
-     "resume": "Entre fin octobre et début novembre : 480 bâtonnets d'explosifs à Bétérou, 164 kg de stupéfiants à Ekpè et 60 100 dollars à Godomey.",
-     "url": "https://beninwebtv.com/benin-douanes-explosifs-beterou-stupefiants-ekpe-devises-godomey/"
-    },
-    {
-     "date": "2026-11-19",
-     "journal": "Le Matinal",
-     "titre": "Cotonou : 1 150 cartons de comprimés « Atinkinkouin » saisis",
-     "resume": "La police a saisi 73 kg de ces comprimés dangereux et plus de 1,4 million FCFA ; trois suspects ont été arrêtés.",
-     "url": "https://lematinal.bj/lutte-contre-le-trafic-de-produits-psychotropes-au-benin-1150-cartons-de-comprimes-atinkinkouin-saisis-trois-suspects-interpelles-a-cotonou/"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "Bénin Web TV",
-     "titre": "Kémi Séba : l'examen de l'extradition renvoyé au 3 février 2027",
-     "resume": "La justice sud-africaine a reporté le dossier ; l'activiste reste détenu et une demande de liberté sous caution sera examinée à partir du 26 novembre.",
-     "url": "https://beninwebtv.com/kemi-seba-extradition-benin-renvoyee-3-fevrier-2027/"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "Matin Libre",
-     "titre": "Salaires en Afrique : le Bénin dans la moyenne basse",
-     "resume": "Selon une étude sur 54 pays, le salaire net moyen au Bénin tourne autour de 140 dollars par mois (environ 81 000 FCFA), loin derrière Djibouti.",
-     "url": "https://matinlibre.com/2026/11/20/economie-salaires-moyens-nets-les-plus-eleves-en-afrique-le-benin-dans-la-moyenne-basse-djibouti-afrique-du-sud-et-seychelles-le-podium/"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "SRTB",
-     "titre": "Le 5e Salon national du livre ouvert à Cotonou",
-     "resume": "Lancé le 19 novembre au Palais des Congrès sur le thème de la poésie, il se tient jusqu'au dimanche 22 novembre.",
-     "url": "https://srtb.bj/salon-national-du-livre-2026-les-jeunes-doivent-aller-a-lecole-de-la-poesie-mais-egalement-a-lecole-de-la-creativite-affirme-florent-couao-zotti"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "La Nouvelle Tribune",
-     "titre": "Ouidah teste les indicateurs Culture 2030 de l'UNESCO",
-     "resume": "Un atelier des 18 et 19 novembre a examiné 22 indicateurs pour mesurer l'apport de la culture au développement.",
-     "url": "https://lanouvelletribune.info/2026/11/benin-ouidah-experimente-les-indicateurs-culture-2030-de-lunesco"
-    },
-    {
-     "date": "2026-11-20",
-     "journal": "Bénin Web TV",
-     "titre": "Monnaie ECO : la CEDEAO prépare un lancement progressif en 2027",
-     "resume": "Les ministres réunis à Abidjan ont travaillé sur les institutions et la gouvernance ; aucune mise en circulation n'a été décidée.",
-     "url": "https://beninwebtv.com/monnaie-eco-cedeao-abidjan-conditions-lancement-2027/"
-    }
-   ]
   }
  ],
  "conciergerie": {
@@ -1414,6 +1407,14 @@
   "actus": [
    {
     "date": "2026-12-04",
+    "titre": "Près de 70 agents de voyage français ont découvert le Bénin",
+    "resume": "Du 12 au 16 novembre, Bénin Tours a accueilli, avec les agences EDV Île-de-France et la compagnie Corsair, près de 70 professionnels du voyage à Cotonou, Ouidah, Ganvié, Porto-Novo et Adjarra, une première pour la destination.",
+    "idee": "Se faire connaître des réceptifs comme Bénin Tours pour loger et accueillir les groupes venus de France.",
+    "source": "Oukoikan",
+    "url": "https://oukoikan.com/2026/12/04/benin-professionnels-voyage-francais-edv-ile-de-france/"
+   },
+   {
+    "date": "2026-12-04",
     "titre": "Guides de tourisme : autorisation obligatoire à partir du 15 décembre",
     "resume": "Dès le 15 décembre 2026, seuls les guides munis d'une autorisation provisoire d'exercice pourront travailler ; les agences et réceptifs sont priés de ne faire appel qu'à eux, et chacun peut vérifier sur recensementguide.bj. Une formation nationale suivra à partir de mai 2027.",
     "idee": "Constituer dès maintenant une liste de guides autorisés (vérifiés sur recensementguide.bj) à proposer aux clients pour les Vodun Days.",
@@ -1451,6 +1452,30 @@
     "idee": "Rédiger un règlement intérieur clair (fêtes interdites, nombre de personnes, voisinage) pour protéger les propriétaires et éviter les plaintes.",
     "source": "WiseVoter",
     "url": "https://wisevoter.com/world/us/ga/augusta/2026/12/04/augusta-short-term-rental-zoning-rules"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Airbnb limite les corvées demandées aux voyageurs au départ",
+    "resume": "Pour les réservations faites depuis le 20 novembre, les hôtes ne peuvent plus exiger vaisselle, lessive, changement de draps ou sortie des poubelles ; ils peuvent encore demander de mettre la vaisselle dans l'évier, trier les déchets et fermer à clé. Airbnb passe les annonces en revue jusqu'en mars 2027 et laisse au moins 20 jours pour se mettre en règle.",
+    "idee": "Relire le règlement intérieur des logements gérés et inclure le ménage de sortie dans l'offre de l'agence, c'est un argument de plus pour les propriétaires.",
+    "source": "TownLift",
+    "url": "https://townlift.com/2026/12/new-airbnb-rules-restrict-what-hosts-can-ask-guests-to-do-before-checkout/"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "Fêtes à Cotonou : un agenda chargé jusqu'aux Vodun Days",
+    "resume": "Après le Cotonou Comedy Festival et le FIMIKA, le festival WeLoveEya se tient les 26 et 27 décembre place de l'Amazone, avant les Vodun Days à Ouidah du 2 au 9 janvier 2027.",
+    "idee": "Préparer un forfait « fêtes » (logement, transferts, billets d'événements) pour les visiteurs de fin décembre à début janvier.",
+    "source": "Oukoikan",
+    "url": "https://oukoikan.com/2026/12/02/le-benin-en-fete-quand-le-monde-entier-a-les-yeux-rives-sur-cotonou/"
+   },
+   {
+    "date": "2026-12-02",
+    "titre": "New York garde ses règles strictes malgré la demande d'Airbnb",
+    "resume": "Airbnb voulait autoriser la location des résidences principales quand le bail le permet, mais la ville maintient l'enregistrement obligatoire, l'interdiction de louer un logement entier moins de 30 jours et la présence de l'hôte avec deux voyageurs maximum.",
+    "idee": "Garder en tête que les règles peuvent se durcir : proposer aux propriétaires une gestion parfaitement déclarée dès le départ.",
+    "source": "Wisevoter",
+    "url": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/03/nyc-short-term-rental-crackdown-airbnb-proposal"
    },
    {
     "date": "2026-12-01",
@@ -1699,38 +1724,6 @@
     "idee": "Proposer aux voyageurs logés à Cotonou une excursion clé en main vers Abomey (transport, guide, repas), et nouer un contact avec l'office du tourisme.",
     "source": "Le Matinal",
     "url": "https://lematinal.bj/politique-touristique-dabomey-de-lheritage-royal-a-la-strategie-2030/"
-   },
-   {
-    "date": "2026-11-12",
-    "titre": "Location courte durée : nouvelles limites en Irlande, à Las Vegas et à Medellín",
-    "resume": "L'Irlande refuse désormais en principe les nouvelles autorisations de location courte durée dans ses 25 villes de plus de 20 000 habitants, le comté de Las Vegas impose 1 000 pieds entre deux logements loués, et Medellín veut faire appliquer une interdiction en zone résidentielle.",
-    "idee": "Partout, les villes encadrent la location courte durée : garder pour chaque logement un dossier en règle (titre, autorisation, déclaration fiscale) pour être prêt si le Bénin légifère.",
-    "source": "Rental Scale-Up",
-    "url": "https://www.rentalscaleup.com/short-term-rental-policies-la-ireland-medellin/"
-   },
-   {
-    "date": "2026-11-12",
-    "titre": "Location courte durée : la moitié des réservations arrivent au dernier moment",
-    "resume": "Selon PriceLabs, la moitié des réservations de novembre sont faites dans les 20 jours avant l'arrivée ; un calendrier vide à mi-mois n'est donc pas forcément inquiétant.",
-    "idee": "Ne pas baisser les prix trop tôt : fixer une règle de remise seulement à 7-10 jours de la date libre.",
-    "source": "RentalScaleUp (PriceLabs)",
-    "url": "https://www.rentalscaleup.com/thanksgiving-vacation-rental-pricing/"
-   },
-   {
-    "date": "2026-11-11",
-    "titre": "Règle Airbnb sur le ménage : la contestation grandit avant le 20 novembre",
-    "resume": "À partir des réservations du 20 novembre, les hôtes ne pourront plus exiger de tâches ménagères au départ ; une pétition des hôtes approchait 28 000 signatures et certains appellent à bloquer leur calendrier ce jour-là.",
-    "idee": "Annoncer aux propriétaires que la conciergerie prend en charge tout le ménage de départ, ce qui rend la nouvelle règle sans effet pour eux.",
-    "source": "Northeastern University",
-    "url": "https://news.northeastern.edu/2026/11/11/airbnb-cleaning-rules"
-   },
-   {
-    "date": "2026-11-11",
-    "titre": "Cotonou Comedy Festival du 1er au 6 décembre",
-    "resume": "La 2e édition du festival d'humour, organisée par le gouvernement et le groupe JokeNation (lié au Montreux Comedy Festival), se tiendra à Cotonou, Abomey-Calavi et Parakou, avec galas, village du rire et rencontres de l'humour africain.",
-    "idee": "Anticiper la demande d'hébergement début décembre et proposer aux voyageurs un petit guide des soirées du festival.",
-    "source": "Gouvernement du Bénin",
-    "url": "https://www.gouv.bj/article/3737/cotonou-comedy-festival-2026-benin-renforce-ambition-faire-humour-veritable-industrie-culturelle-cotonou-abomey-calavi-parakou-accueille-activites-decembre-2026-/"
    }
   ]
  },
@@ -1827,6 +1820,13 @@
    "rubrique": "conciergerie"
   },
   {
+   "date": "2026-12-26",
+   "titre": "Festival WeLoveEya à Cotonou (26 et 27 décembre)",
+   "detail": "Deux jours de festival place de l'Amazone, en pleine période de retour de la diaspora : forte demande d'hébergement attendue.",
+   "url": "https://oukoikan.com/2026/12/02/le-benin-en-fete-quand-le-monde-entier-a-les-yeux-rives-sur-cotonou/",
+   "rubrique": "conciergerie"
+  },
+  {
    "date": "2026-12-31",
    "titre": "Route des Pêches : date limite de démarrage des constructions",
    "detail": "Les attributaires de parcelles commerciales entre Marie Stella et Adounko doivent avoir lancé leurs travaux, sous peine de perdre leur parcelle ; les bâtiments devront être achevés fin 2028.",
@@ -1866,6 +1866,20 @@
    "titre": "Cotonou : réouverture prévue des rues 12 007 et 12 048",
    "detail": "Fermées depuis le 26 octobre pour le projet Asphaltage 1B près du futur hôtel de ville, ces rues doivent rouvrir à cette date.",
    "url": "https://benin-news.com/2026/10/22/cotonou-fermeture-deux-rues-asphaltage-1b/",
+   "rubrique": "btp"
+  },
+  {
+   "date": "2027-01-27",
+   "titre": "Togo : date limite des offres pour la ligne 161 kV Légbassito–Notsé–Kpalimé",
+   "detail": "Remise des offres jusqu'à 10 heures pour ce chantier de ligne haute tension financé avec la Banque mondiale.",
+   "url": "https://www.togofirst.com/fr/energies/0412-20855-togo-un-appel-d-offres-de-60-millions-pour-relier-legbassito-notse-et-kpalime-en-haute-tension",
+   "rubrique": "btp"
+  },
+  {
+   "date": "2027-02-11",
+   "titre": "PERU II : date limite des offres pour l'électrification de 376 localités",
+   "detail": "La SBEE attend les offres à 10 heures pour ce marché estimé à 44,065 milliards FCFA hors taxes.",
+   "url": "https://beninwebtv.bj/benin-electrification-rurale-peru-ii-marche-376-localites/",
    "rubrique": "btp"
   },
   {
